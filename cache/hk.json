@@ -1,0 +1,419 @@
+{
+  "reporters": [
+    {
+      "name": "한경우",
+      "article_count": 4,
+      "recent_articles": [
+        {
+          "title": "7월 한달간 원화값 8.81% 상승…2009년 3월 이후 최대폭",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316336?sid=101",
+          "date": "2026.08.02. 오전 9:44"
+        },
+        {
+          "title": "대체 얼마를 날린 거야…'86% 폭락' 개미들 곡소리 터졌다",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316326?sid=101",
+          "date": "2026.08.02. 오전 8:28"
+        },
+        {
+          "title": "\"50조가 두 달 만에…\" 미장 몰려간 서학개미 '대참사'",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316319?sid=101",
+          "date": "2026.08.02. 오전 7:20"
+        },
+        {
+          "title": "삼전닉스만 믿었다가 '눈물'…급락장서 뜨는 투자법 뭐길래 [투자톡]",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316285?sid=101",
+          "date": "2026.08.01. 오후 2:48"
+        }
+      ],
+      "top_categories": {
+        "경제": 4
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "양지윤",
+      "article_count": 3,
+      "recent_articles": [
+        {
+          "title": "'삼전닉스 싸게 살 기회'…한국 부자들 '2400억' 쓸어담았다",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316371?sid=101",
+          "date": "2026.08.02. 오후 1:45"
+        },
+        {
+          "title": "\"韓 변동성 오히려 좋아\"…코스피200 커버드콜 홍콩 첫 출시",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316305?sid=101",
+          "date": "2026.08.01. 오후 8:23"
+        },
+        {
+          "title": "단일종목 레버리지 문턱 높이자 '풍선 효과'",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316140?sid=101",
+          "date": "2026.07.31. 오후 5:59"
+        }
+      ],
+      "top_categories": {
+        "경제": 3
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "이수",
+      "article_count": 3,
+      "recent_articles": [
+        {
+          "title": "코스피 20% 폭락장에…'이곳'에 투자한 개미들은 웃었다",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316251?sid=101",
+          "date": "2026.08.01. 오전 8:26"
+        },
+        {
+          "title": "아마존 실적 훈풍에 상승 마감…나스닥 1%↑ [뉴욕증시 브리핑]",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316246?sid=101",
+          "date": "2026.08.01. 오전 7:43"
+        },
+        {
+          "title": "엔비디아, 나흘 만에 애플 제치고 '세계 시총 1위' 탈환",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316244?sid=101",
+          "date": "2026.08.01. 오전 7:15"
+        }
+      ],
+      "top_categories": {
+        "경제": 3
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "노정동",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "코스피, 역대 상승률 1위 대폭등…\"기술적 반등 시작\" [주간전망]",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316324?sid=101",
+          "date": "2026.08.02. 오전 8:01"
+        },
+        {
+          "title": "보완책 효과 있었나…단일종목 레버리지 거래량 '뚝' [노정동의 어쩌다 투자자]",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316266?sid=101",
+          "date": "2026.08.01. 오전 10:31"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김익환",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "韓·美·日 '환율공조'…원·달러 1418원",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316192?sid=101",
+          "date": "2026.07.31. 오후 7:01"
+        },
+        {
+          "title": "한 달 만에 141원 '수직 낙하'…고환율 끌어내린 세 가지 요인",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316191?sid=101",
+          "date": "2026.07.31. 오후 7:01"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "황정수",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "'1500% 수익 신화' 美 레버리지 펀드의 몰락…시장은 안도했다",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316139?sid=101",
+          "date": "2026.07.31. 오후 5:59"
+        },
+        {
+          "title": "시타델 CEO 그리핀, 이번에도 저점 매수 본능?",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316136?sid=101",
+          "date": "2026.07.31. 오후 5:57"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "전예진",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "월 9만5000원씩 국민연금 20년 부었더니…'이 정도였어?' 깜짝",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316344?sid=101",
+          "date": "2026.08.02. 오전 11:01"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "강경주",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "\"삼성전자, SK하이닉스 추월하고 1위\"…파격 전망 나왔다 [강경주의 테크X]",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316282?sid=101",
+          "date": "2026.08.01. 오후 2:01"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "최만수",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "한 달 만에 141원 '수직 낙하'…고환율 끌어내린 세 가지 요인",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316191?sid=101",
+          "date": "2026.07.31. 오후 7:01"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "한명현",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "'1500% 수익 신화' 美 레버리지 펀드의 몰락…시장은 안도했다",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316139?sid=101",
+          "date": "2026.07.31. 오후 5:59"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "고송희",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "빅테크 AI지출 확대 기조에 삼전닉스 급등…\"공포 정점은 지났다\"",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316134?sid=101",
+          "date": "2026.07.31. 오후 5:56"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "이선아",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "빅테크 AI지출 확대 기조에 삼전닉스 급등…\"공포 정점은 지났다\"",
+          "url": "https://n.news.naver.com/mnews/article/015/0005316134?sid=101",
+          "date": "2026.07.31. 오후 5:56"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    }
+  ],
+  "articles": [
+    {
+      "title": "'삼전닉스 싸게 살 기회'…한국 부자들 '2400억' 쓸어담았다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316371?sid=101",
+      "reporters": [
+        "양지윤"
+      ],
+      "date": "2026.08.02. 오후 1:45",
+      "category": "경제"
+    },
+    {
+      "title": "월 9만5000원씩 국민연금 20년 부었더니…'이 정도였어?' 깜짝",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316344?sid=101",
+      "reporters": [
+        "전예진"
+      ],
+      "date": "2026.08.02. 오전 11:01",
+      "category": "경제"
+    },
+    {
+      "title": "7월 한달간 원화값 8.81% 상승…2009년 3월 이후 최대폭",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316336?sid=101",
+      "reporters": [
+        "한경우"
+      ],
+      "date": "2026.08.02. 오전 9:44",
+      "category": "경제"
+    },
+    {
+      "title": "대체 얼마를 날린 거야…'86% 폭락' 개미들 곡소리 터졌다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316326?sid=101",
+      "reporters": [
+        "한경우"
+      ],
+      "date": "2026.08.02. 오전 8:28",
+      "category": "경제"
+    },
+    {
+      "title": "코스피, 역대 상승률 1위 대폭등…\"기술적 반등 시작\" [주간전망]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316324?sid=101",
+      "reporters": [
+        "노정동"
+      ],
+      "date": "2026.08.02. 오전 8:01",
+      "category": "경제"
+    },
+    {
+      "title": "\"50조가 두 달 만에…\" 미장 몰려간 서학개미 '대참사'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316319?sid=101",
+      "reporters": [
+        "한경우"
+      ],
+      "date": "2026.08.02. 오전 7:20",
+      "category": "경제"
+    },
+    {
+      "title": "\"韓 변동성 오히려 좋아\"…코스피200 커버드콜 홍콩 첫 출시",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316305?sid=101",
+      "reporters": [
+        "양지윤"
+      ],
+      "date": "2026.08.01. 오후 8:23",
+      "category": "경제"
+    },
+    {
+      "title": "삼전닉스만 믿었다가 '눈물'…급락장서 뜨는 투자법 뭐길래 [투자톡]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316285?sid=101",
+      "reporters": [
+        "한경우"
+      ],
+      "date": "2026.08.01. 오후 2:48",
+      "category": "경제"
+    },
+    {
+      "title": "\"삼성전자, SK하이닉스 추월하고 1위\"…파격 전망 나왔다 [강경주의 테크X]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316282?sid=101",
+      "reporters": [
+        "강경주"
+      ],
+      "date": "2026.08.01. 오후 2:01",
+      "category": "경제"
+    },
+    {
+      "title": "\"얼마나 빠졌나 묻지 마라\"…폭락장에서 봐야 할 '이것' [이주영의 시장을 꿰뚫는 기술]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316275?sid=101",
+      "reporters": [],
+      "date": "2026.08.01. 오후 12:48",
+      "category": "경제"
+    },
+    {
+      "title": "보완책 효과 있었나…단일종목 레버리지 거래량 '뚝' [노정동의 어쩌다 투자자]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316266?sid=101",
+      "reporters": [
+        "노정동"
+      ],
+      "date": "2026.08.01. 오전 10:31",
+      "category": "경제"
+    },
+    {
+      "title": "코스피 20% 폭락장에…'이곳'에 투자한 개미들은 웃었다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316251?sid=101",
+      "reporters": [
+        "이수"
+      ],
+      "date": "2026.08.01. 오전 8:26",
+      "category": "경제"
+    },
+    {
+      "title": "아마존 실적 훈풍에 상승 마감…나스닥 1%↑ [뉴욕증시 브리핑]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316246?sid=101",
+      "reporters": [
+        "이수"
+      ],
+      "date": "2026.08.01. 오전 7:43",
+      "category": "경제"
+    },
+    {
+      "title": "엔비디아, 나흘 만에 애플 제치고 '세계 시총 1위' 탈환",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316244?sid=101",
+      "reporters": [
+        "이수"
+      ],
+      "date": "2026.08.01. 오전 7:15",
+      "category": "경제"
+    },
+    {
+      "title": "韓·美·日 '환율공조'…원·달러 1418원",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316192?sid=101",
+      "reporters": [
+        "김익환"
+      ],
+      "date": "2026.07.31. 오후 7:01",
+      "category": "경제"
+    },
+    {
+      "title": "한 달 만에 141원 '수직 낙하'…고환율 끌어내린 세 가지 요인",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316191?sid=101",
+      "reporters": [
+        "김익환",
+        "최만수"
+      ],
+      "date": "2026.07.31. 오후 7:01",
+      "category": "경제"
+    },
+    {
+      "title": "단일종목 레버리지 문턱 높이자 '풍선 효과'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316140?sid=101",
+      "reporters": [
+        "양지윤"
+      ],
+      "date": "2026.07.31. 오후 5:59",
+      "category": "경제"
+    },
+    {
+      "title": "'1500% 수익 신화' 美 레버리지 펀드의 몰락…시장은 안도했다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316139?sid=101",
+      "reporters": [
+        "황정수",
+        "한명현"
+      ],
+      "date": "2026.07.31. 오후 5:59",
+      "category": "경제"
+    },
+    {
+      "title": "시타델 CEO 그리핀, 이번에도 저점 매수 본능?",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316136?sid=101",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026.07.31. 오후 5:57",
+      "category": "경제"
+    },
+    {
+      "title": "빅테크 AI지출 확대 기조에 삼전닉스 급등…\"공포 정점은 지났다\"",
+      "url": "https://n.news.naver.com/mnews/article/015/0005316134?sid=101",
+      "reporters": [
+        "고송희",
+        "이선아"
+      ],
+      "date": "2026.07.31. 오후 5:56",
+      "category": "경제"
+    }
+  ],
+  "last_updated": "2026-08-02 14:56:48",
+  "date": "2026-08-02"
+}

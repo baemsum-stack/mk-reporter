@@ -1,0 +1,370 @@
+{
+  "reporters": [
+    {
+      "name": "배한님",
+      "article_count": 7,
+      "recent_articles": [
+        {
+          "title": "악몽의 7월 끝, 8월은 웃을까…팔란티어·샌디스크 실적까지 확인해야",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394078?sid=101",
+          "date": "2026.07.31. 오후 5:07"
+        },
+        {
+          "title": "코스피 5500→6500, SK하이닉스 '상한가'...진기록 쏟아진 증시",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394036?sid=101",
+          "date": "2026.07.31. 오후 4:15"
+        },
+        {
+          "title": "[스팟]코스닥, 74.98포인트(11.63%) 오른 719.76 마감…역대 상승률 2위",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394013?sid=101",
+          "date": "2026.07.31. 오후 3:34"
+        },
+        {
+          "title": "[스팟]코스피, 1001포인트(17.91%) 오른 6595.45 마감…상승률·상승폭 역대 1위",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394012?sid=101",
+          "date": "2026.07.31. 오후 3:33"
+        },
+        {
+          "title": "외국인들 5조원 쓸어 담았다...SK하이닉스, 첫 30% 상한가",
+          "url": "https://n.news.naver.com/mnews/article/008/0005393981?sid=101",
+          "date": "2026.07.31. 오후 2:42"
+        }
+      ],
+      "top_categories": {
+        "경제": 7
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "방윤영",
+      "article_count": 4,
+      "recent_articles": [
+        {
+          "title": "개미 광풍 잡겠다며 16년 전 'ELW 카드' 꺼냈다…시장 붕괴 트라우마",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394335?sid=101",
+          "date": "2026.08.02. 오전 6:30"
+        },
+        {
+          "title": "'ELW 규제' 스터디 금융당국, 레버리지 ETF도 고사 시킨다",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394181?sid=101",
+          "date": "2026.08.01. 오전 5:00"
+        },
+        {
+          "title": "금융위, 중복상장 원칙금지 가이드라인 승인…다음달 3일부터 시행",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394109?sid=101",
+          "date": "2026.07.31. 오후 5:43"
+        },
+        {
+          "title": "6월에 '50조' 던진 외인,  오늘은 7조 샀다…추세 바뀌나",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394046?sid=101",
+          "date": "2026.07.31. 오후 4:29"
+        }
+      ],
+      "top_categories": {
+        "경제": 4
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "성시호",
+      "article_count": 3,
+      "recent_articles": [
+        {
+          "title": "\"계좌 녹는다\" 비명에 규제→시장 붕괴...16년 전 'ELW 트라우마'",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394185?sid=101",
+          "date": "2026.08.01. 오전 5:20"
+        },
+        {
+          "title": "현금 3000만원 없어서 못 샀나…60% 폭등했는데 레버리지 거래 '뚝'",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394112?sid=101",
+          "date": "2026.07.31. 오후 5:50"
+        },
+        {
+          "title": "상장주식 240% 유증에 SK디앤디 소액주주, 회사와 대립",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394059?sid=101",
+          "date": "2026.07.31. 오후 4:52"
+        }
+      ],
+      "top_categories": {
+        "경제": 3
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김지현",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "뺄 수도 없는데...'20% 손실 보전' 국민성장펀드, 두 달만 마이너스?",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394368?sid=101",
+          "date": "2026.08.02. 오전 10:02"
+        },
+        {
+          "title": "홍콩 CSOP, 코스피200 커버드콜 상장",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394028?sid=101",
+          "date": "2026.07.31. 오후 4:02"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김경렬",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "\"2배는 먹어야지\" 뛰어들었다가 통곡…현금 3000만원에 '한 방' 베팅 멈출까",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394337?sid=101",
+          "date": "2026.08.02. 오전 7:00"
+        },
+        {
+          "title": "단일종목 레버리지 ETF '예탁금 상향' 단기 효과 있었다",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394186?sid=101",
+          "date": "2026.08.01. 오전 5:30"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김은령",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "\"2배는 먹어야지\" 뛰어들었다가 통곡…현금 3000만원에 '한 방' 베팅 멈출까",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394337?sid=101",
+          "date": "2026.08.02. 오전 7:00"
+        },
+        {
+          "title": "\"2배 먹자\" 뛰어들었다가 -70%...\"그때랑 똑같다\" 한국 개미 잔혹사",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394187?sid=101",
+          "date": "2026.08.01. 오전 5:40"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김근희",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "롤러코스터 한 주…실적 좋은 종목만 살았다[김근희의 증시랩업]",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394234?sid=101",
+          "date": "2026.08.01. 오전 9:30"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김나경",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "'ELW 규제' 스터디 금융당국, 레버리지 ETF도 고사 시킨다",
+          "url": "https://n.news.naver.com/mnews/article/008/0005394181?sid=101",
+          "date": "2026.08.01. 오전 5:00"
+        }
+      ],
+      "top_categories": {
+        "경제": 1
+      },
+      "recent_date": ""
+    }
+  ],
+  "articles": [
+    {
+      "title": "뺄 수도 없는데...'20% 손실 보전' 국민성장펀드, 두 달만 마이너스?",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394368?sid=101",
+      "reporters": [
+        "김지현"
+      ],
+      "date": "2026.08.02. 오전 10:02",
+      "category": "경제"
+    },
+    {
+      "title": "\"2배는 먹어야지\" 뛰어들었다가 통곡…현금 3000만원에 '한 방' 베팅 멈출까",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394337?sid=101",
+      "reporters": [
+        "김경렬",
+        "김은령"
+      ],
+      "date": "2026.08.02. 오전 7:00",
+      "category": "경제"
+    },
+    {
+      "title": "개미 광풍 잡겠다며 16년 전 'ELW 카드' 꺼냈다…시장 붕괴 트라우마",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394335?sid=101",
+      "reporters": [
+        "방윤영"
+      ],
+      "date": "2026.08.02. 오전 6:30",
+      "category": "경제"
+    },
+    {
+      "title": "롤러코스터 한 주…실적 좋은 종목만 살았다[김근희의 증시랩업]",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394234?sid=101",
+      "reporters": [
+        "김근희"
+      ],
+      "date": "2026.08.01. 오전 9:30",
+      "category": "경제"
+    },
+    {
+      "title": "\"2배 먹자\" 뛰어들었다가 -70%...\"그때랑 똑같다\" 한국 개미 잔혹사",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394187?sid=101",
+      "reporters": [
+        "김은령"
+      ],
+      "date": "2026.08.01. 오전 5:40",
+      "category": "경제"
+    },
+    {
+      "title": "단일종목 레버리지 ETF '예탁금 상향' 단기 효과 있었다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394186?sid=101",
+      "reporters": [
+        "김경렬"
+      ],
+      "date": "2026.08.01. 오전 5:30",
+      "category": "경제"
+    },
+    {
+      "title": "\"계좌 녹는다\" 비명에 규제→시장 붕괴...16년 전 'ELW 트라우마'",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394185?sid=101",
+      "reporters": [
+        "성시호"
+      ],
+      "date": "2026.08.01. 오전 5:20",
+      "category": "경제"
+    },
+    {
+      "title": "\"시장 붕괴\" 16년 전 카드 만지작...레버리지ETF 대책에 업계 \"부적절\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394183?sid=101",
+      "reporters": [
+        "배한님"
+      ],
+      "date": "2026.08.01. 오전 5:10",
+      "category": "경제"
+    },
+    {
+      "title": "'ELW 규제' 스터디 금융당국, 레버리지 ETF도 고사 시킨다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394181?sid=101",
+      "reporters": [
+        "방윤영",
+        "김나경"
+      ],
+      "date": "2026.08.01. 오전 5:00",
+      "category": "경제"
+    },
+    {
+      "title": "금융위, '회계기준 위반' 만호제강 6억·의왕백운PFV 3억 과징금",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394128?sid=101",
+      "reporters": [
+        "배한님"
+      ],
+      "date": "2026.07.31. 오후 6:23",
+      "category": "경제"
+    },
+    {
+      "title": "현금 3000만원 없어서 못 샀나…60% 폭등했는데 레버리지 거래 '뚝'",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394112?sid=101",
+      "reporters": [
+        "성시호"
+      ],
+      "date": "2026.07.31. 오후 5:50",
+      "category": "경제"
+    },
+    {
+      "title": "금융위, 중복상장 원칙금지 가이드라인 승인…다음달 3일부터 시행",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394109?sid=101",
+      "reporters": [
+        "방윤영"
+      ],
+      "date": "2026.07.31. 오후 5:43",
+      "category": "경제"
+    },
+    {
+      "title": "악몽의 7월 끝, 8월은 웃을까…팔란티어·샌디스크 실적까지 확인해야",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394078?sid=101",
+      "reporters": [
+        "배한님"
+      ],
+      "date": "2026.07.31. 오후 5:07",
+      "category": "경제"
+    },
+    {
+      "title": "상장주식 240% 유증에 SK디앤디 소액주주, 회사와 대립",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394059?sid=101",
+      "reporters": [
+        "성시호"
+      ],
+      "date": "2026.07.31. 오후 4:52",
+      "category": "경제"
+    },
+    {
+      "title": "6월에 '50조' 던진 외인,  오늘은 7조 샀다…추세 바뀌나",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394046?sid=101",
+      "reporters": [
+        "방윤영"
+      ],
+      "date": "2026.07.31. 오후 4:29",
+      "category": "경제"
+    },
+    {
+      "title": "코스피 5500→6500, SK하이닉스 '상한가'...진기록 쏟아진 증시",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394036?sid=101",
+      "reporters": [
+        "배한님"
+      ],
+      "date": "2026.07.31. 오후 4:15",
+      "category": "경제"
+    },
+    {
+      "title": "홍콩 CSOP, 코스피200 커버드콜 상장",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394028?sid=101",
+      "reporters": [
+        "김지현"
+      ],
+      "date": "2026.07.31. 오후 4:02",
+      "category": "경제"
+    },
+    {
+      "title": "[스팟]코스닥, 74.98포인트(11.63%) 오른 719.76 마감…역대 상승률 2위",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394013?sid=101",
+      "reporters": [
+        "배한님"
+      ],
+      "date": "2026.07.31. 오후 3:34",
+      "category": "경제"
+    },
+    {
+      "title": "[스팟]코스피, 1001포인트(17.91%) 오른 6595.45 마감…상승률·상승폭 역대 1위",
+      "url": "https://n.news.naver.com/mnews/article/008/0005394012?sid=101",
+      "reporters": [
+        "배한님"
+      ],
+      "date": "2026.07.31. 오후 3:33",
+      "category": "경제"
+    },
+    {
+      "title": "외국인들 5조원 쓸어 담았다...SK하이닉스, 첫 30% 상한가",
+      "url": "https://n.news.naver.com/mnews/article/008/0005393981?sid=101",
+      "reporters": [
+        "배한님"
+      ],
+      "date": "2026.07.31. 오후 2:42",
+      "category": "경제"
+    }
+  ],
+  "last_updated": "2026-08-02 12:40:26",
+  "date": "2026-08-02"
+}
