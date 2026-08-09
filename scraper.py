@@ -325,8 +325,33 @@ def test_scrape():
         if not articles:
             return jsonify({"error": "no articles", "html_sample": r.text[:500]})
         first = articles[0]
+        # 기사 HTML 직접 가져오기
+        r2 = safe_get(first["url"])
+        html_sample = ""
+        byline_found = ""
+        if r2:
+            from bs4 import BeautifulSoup as BS
+            s2 = BS(r2.text, "html.parser")
+            # 바이라인 셀렉터 시도
+            sels = ["em.media_end_head_journalist_name", "span.byline_s", "div.byline"]
+            for sel in sels:
+                els = s2.select(sel)
+                if els:
+                    byline_found = sel + ": " + els[0].get_text()
+                    break
+            # 메타태그
+            meta = s2.find("meta", {"name": "author"})
+            meta_val = meta.get("content", "") if meta else ""
+            html_sample = r2.text[2000:2500]
         detail = fetch_detail_naver(first["url"])
-        return jsonify({"article_count": len(articles), "first": first, "detail": detail})
+        return jsonify({
+            "article_count": len(articles),
+            "first": first,
+            "detail": detail,
+            "byline_found": byline_found,
+            "meta_author": meta_val,
+            "html_sample": html_sample,
+        })
     except Exception as e:
         import traceback
         return jsonify({"error": str(e), "traceback": traceback.format_exc()})
