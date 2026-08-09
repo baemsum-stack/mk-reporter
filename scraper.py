@@ -140,6 +140,7 @@ def fetch_list_naver(oid, page=1):
 def fetch_detail_naver(url):
     r = safe_get(url)
     if not r:
+        print(f"[WARN] fetch failed: {url}")
         return {"reporters": [], "date": "", "category": ""}
     soup = BeautifulSoup(r.text, "html.parser")
     byline = ""
@@ -162,6 +163,7 @@ def fetch_detail_naver(url):
         body = soup.select_one("div#articleBodyContents") or soup.select_one("div.article_body")
         if body:
             byline = body.get_text()[-200:]
+    print(f"[DEBUG] url={url[-30:]} byline={byline[:30] if byline else 'EMPTY'} reporters={parse_name(byline)}")
     date_el = (
         soup.select_one("span.media_end_head_info_datestamp_time._ARTICLE_DATE_TIME")
         or soup.select_one("span.media_end_head_info_datestamp_time")
@@ -327,7 +329,14 @@ def start():
             state["status"] = "done"
             state["message"] = "오늘 수집 완료 (캐시)"
         return jsonify({"ok": True, "cached": True})
-    threading.Thread(target=run_scrape, args=(media_key, pages), daemon=True).start()
+    def run_with_log(mk, pg):
+        try:
+            run_scrape(mk, pg)
+        except Exception as e:
+            import traceback
+            print(f"[ERROR] {mk}: {e}")
+            traceback.print_exc()
+    threading.Thread(target=run_with_log, args=(media_key, pages), daemon=True).start()
     return jsonify({"ok": True, "cached": False})
 
 
