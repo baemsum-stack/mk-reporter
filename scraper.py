@@ -308,6 +308,30 @@ def index():
     return send_from_directory("static", "index.html")
 
 
+@app.route("/api/test_scrape")
+def test_scrape():
+    try:
+        oid = "009"
+        url = f"https://news.naver.com/main/list.naver?mode=LS2D&mid=shm&sid1=101&sid2=258&oid={oid}&page=1"
+        r = safe_get(url)
+        if not r:
+            return jsonify({"error": "fetch failed"})
+        soup = BeautifulSoup(r.text, "html.parser")
+        articles = []
+        for item in soup.select("ul.type06_headline li, ul.type06 li"):
+            a = item.select_one("dt:not(.photo) a") or item.select_one("dt a")
+            if a and a.get("href"):
+                articles.append({"title": a.get_text(strip=True), "url": a["href"]})
+        if not articles:
+            return jsonify({"error": "no articles", "html_sample": r.text[:500]})
+        first = articles[0]
+        detail = fetch_detail_naver(first["url"])
+        return jsonify({"article_count": len(articles), "first": first, "detail": detail})
+    except Exception as e:
+        import traceback
+        return jsonify({"error": str(e), "traceback": traceback.format_exc()})
+
+
 @app.route("/api/desk")
 def get_desk():
     return jsonify(DESK_INFO)
