@@ -138,6 +138,7 @@ def fetch_list_naver(oid, page=1):
 
 
 def fetch_detail_naver(url):
+    url = url.replace("n.news.naver.com/mnews/article/", "news.naver.com/article/")
     r = safe_get(url)
     if not r:
         print(f"[WARN] fetch failed: {url}")
