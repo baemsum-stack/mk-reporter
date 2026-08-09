@@ -1,23 +1,23 @@
 {
   "reporters": [
     {
-      "name": "최아영",
+      "name": "한수진",
       "article_count": 3,
       "recent_articles": [
         {
-          "title": "“오른 종목 찾기가 더 어려웠다”…7월 증시, 상장사 10곳 중 7곳 ‘마이너스’",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715406?sid=101",
-          "date": "2026.08.02. 오전 10:39"
+          "title": "“2030 지지율 30%대로 뚝”…부동산·증시 불만에 청년 민심 흔들",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718412?sid=101",
+          "date": "2026.08.09. 오후 1:24"
         },
         {
-          "title": "“폭등했는데도 아직 멀었다”…삼전닉스 목표가, ‘주가의 두 배’",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715382?sid=101",
-          "date": "2026.08.02. 오전 8:47"
+          "title": "삼전닉스 레버리지 막았더니 자금 몰려간 곳은…코스닥 레버리지 ‘날았다’",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718380?sid=101",
+          "date": "2026.08.09. 오전 10:02"
         },
         {
-          "title": "“삼전닉스 말고 우리도 돈 쓸어담았어요”…함박웃음 짓는 증권사들",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715356?sid=101",
-          "date": "2026.08.01. 오후 11:16"
+          "title": "“주가 1000원 못 넘으면 퇴출”…코스닥 상장사 ‘살얼음판’",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718370?sid=101",
+          "date": "2026.08.09. 오전 9:36"
         }
       ],
       "top_categories": {
@@ -26,88 +26,118 @@
       "recent_date": ""
     },
     {
-      "name": "신윤재",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "대폭락 전쟁통에도 15% 뛰었다…LG생건, 중국 대신 이곳서 부활 [이주의 Bull기둥]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715386?sid=101",
-          "date": "2026.08.02. 오전 9:03"
-        },
-        {
-          "title": "제재 감경받은 삼성證…발행어음 인가 청신호",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715126?sid=101",
-          "date": "2026.07.31. 오후 6:13"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김유신",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "카지노 코스피 … 하루만에 18% 폭등",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715132?sid=101",
-          "date": "2026.07.31. 오후 6:15"
-        },
-        {
-          "title": "현기증 나는 코스피…이번엔 하루 18% 폭등",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715098?sid=101",
-          "date": "2026.07.31. 오후 6:06"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
       "name": "김정석",
-      "article_count": 2,
+      "article_count": 3,
       "recent_articles": [
         {
-          "title": "카지노 코스피 … 하루만에 18% 폭등",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715132?sid=101",
-          "date": "2026.07.31. 오후 6:15"
+          "title": "거래소 “단일종목 레버리지 ETF 심사 단축은 사실무근”",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718270?sid=101",
+          "date": "2026.08.08. 오전 10:57"
         },
         {
-          "title": "현기증 나는 코스피…이번엔 하루 18% 폭등",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715098?sid=101",
-          "date": "2026.07.31. 오후 6:06"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "허서윤",
-      "article_count": 1,
-      "recent_articles": [
+          "title": "주주환원 외치고 7% 오른 마이크론…말 아끼고 17% 깎인 하이닉스",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718230?sid=101",
+          "date": "2026.08.08. 오전 6:07"
+        },
         {
-          "title": "“하루 종일 주식창만, 롤러코스터 장세에 미칠 지경”…정신과 찾는 ‘주식 중독’ 개미들",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715421?sid=101",
-          "date": "2026.08.02. 오전 11:30"
+          "title": "'메모리 3인방' 희비, 주주환원이 갈랐다",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718175?sid=101",
+          "date": "2026.08.07. 오후 6:02"
         }
       ],
       "top_categories": {
-        "경제": 1
+        "경제": 3
       },
       "recent_date": ""
     },
     {
       "name": "홍순빈",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "“반도체 몰빵 투자 이젠 안통해”…절반 덜어내고 ‘바이오’ 담으라는데 [여의도란도란]",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718357?sid=101",
+          "date": "2026.08.09. 오전 6:24"
+        },
+        {
+          "title": "“금값 떨어진 지금이 기회다”…골드바 쌓기 시작한 한·중 중앙은행 [원자재로 살아남기]",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718241?sid=101",
+          "date": "2026.08.08. 오전 7:35"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "털뉴스룸",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "“반도체 폭락은 일단락됐다”…전문가가 꼽은 ‘8월 반등’ 시그널",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718266?sid=101",
+          "date": "2026.08.08. 오전 10:23"
+        },
+        {
+          "title": "美증시, 고용 악화에 금리인상 기대 후퇴…S&P500 사상최고치 마감",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718238?sid=101",
+          "date": "2026.08.08. 오전 6:53"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "문일호",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "“GPU도 전력도 아니다”…AI 기업 주가 흔든 건 결국 ‘돈’ [반도체 오디세이]",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718200?sid=101",
+          "date": "2026.08.07. 오후 7:06"
+        },
+        {
+          "title": "코스피 폭락 경고 8배 급증…이번엔 샌디 공포 [플러스 관심종목]",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718197?sid=101",
+          "date": "2026.08.07. 오후 6:46"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "오귀환",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "투자 열풍 꺾이자 … 증권사 CP·전단채 발행 주춤",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718177?sid=101",
+          "date": "2026.08.07. 오후 6:02"
+        },
+        {
+          "title": "어펄마캐피탈, 아이웨어 브랜드 블루엘리펀트에 1000억 투자",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718125?sid=101",
+          "date": "2026.08.07. 오후 5:32"
+        }
+      ],
+      "top_categories": {
+        "경제": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "최근도",
       "article_count": 1,
       "recent_articles": [
         {
-          "title": "그땐 1시간 만에 완판됐는데…“반토막 난 실버바, 당분간 금보다 어렵다” [원자재로 살아남기]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715383?sid=101",
-          "date": "2026.08.02. 오전 9:00"
+          "title": "“중국 때려줘서 고맙습니다 트럼프”...시퍼런 장에 주가 30% 급등한 종목 [이주의 Bull기둥]",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718375?sid=101",
+          "date": "2026.08.09. 오전 9:56"
         }
       ],
       "top_categories": {
@@ -120,9 +150,9 @@
       "article_count": 1,
       "recent_articles": [
         {
-          "title": "이제 ‘진짜’들만 남는다…‘1조원대 매물’ KDB생명 새 주인은 [M&A복덕방]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715348?sid=101",
-          "date": "2026.08.01. 오후 9:34"
+          "title": "블랙스톤·워버그핀커스 참전…달아오른 S&I 매각전 ‘1조 딜’ 될까 [M&A복덕방]",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718334?sid=101",
+          "date": "2026.08.08. 오후 8:58"
         }
       ],
       "top_categories": {
@@ -131,13 +161,13 @@
       "recent_date": ""
     },
     {
-      "name": "맹성규",
+      "name": "문가영",
       "article_count": 1,
       "recent_articles": [
         {
-          "title": "“열대야도 아닌데 잠이 안온다”…7월 최악의 변동성, 8월은 괜찮을까?",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715292?sid=101",
-          "date": "2026.08.01. 오후 1:14"
+          "title": "60% 빠졌던 효성중공업의 반전…주가 되살린 ‘12조 수주’의 힘 [이주의 Bull기둥]",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718274?sid=101",
+          "date": "2026.08.08. 오후 12:57"
         }
       ],
       "top_categories": {
@@ -146,13 +176,13 @@
       "recent_date": ""
     },
     {
-      "name": "이유섭",
+      "name": "전종헌",
       "article_count": 1,
       "recent_articles": [
         {
-          "title": "“하락이 하락 불렀다, 이것 풀리면 주가 제자리”…삼전닉스 반토막의 진짜 원인 [여의도란도란]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715274?sid=101",
-          "date": "2026.08.01. 오전 9:48"
+          "title": "‘말 많은’ 생산적 금융 ISA 전면 재검토하나…이 대통령, 개편안 질타",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718222?sid=101",
+          "date": "2026.08.07. 오후 11:00"
         }
       ],
       "top_categories": {
@@ -161,13 +191,13 @@
       "recent_date": ""
     },
     {
-      "name": "게임진",
+      "name": "백지연",
       "article_count": 1,
       "recent_articles": [
         {
-          "title": "엔씨, ‘아이온’ IP 앞세워 하반기 기대감 키운다",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715268?sid=101",
-          "date": "2026.08.01. 오전 9:13"
+          "title": "‘말 많은’ 생산적 금융 ISA 전면 재검토하나…이 대통령, 개편안 질타",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718222?sid=101",
+          "date": "2026.08.07. 오후 11:00"
         }
       ],
       "top_categories": {
@@ -176,13 +206,13 @@
       "recent_date": ""
     },
     {
-      "name": "이상규",
+      "name": "서동철",
       "article_count": 1,
       "recent_articles": [
         {
-          "title": "“나흘만에 되찾았다”…애플 폭락에 시가총액 1위 복귀한 이 회사",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715247?sid=101",
-          "date": "2026.08.01. 오전 7:24"
+          "title": "GS리테일 영업이익 28% '쑥'",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718178?sid=101",
+          "date": "2026.08.07. 오후 6:02"
         }
       ],
       "top_categories": {
@@ -191,103 +221,13 @@
       "recent_date": ""
     },
     {
-      "name": "문일호",
+      "name": "이진한",
       "article_count": 1,
       "recent_articles": [
         {
-          "title": "AI 고속도로 먼저 깐 아마존 통행세 급증…도로깔 때마다 돈 버는 삼전닉스도 함박웃음 [플러스 관심종목]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715195?sid=101",
-          "date": "2026.07.31. 오후 7:55"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김형주",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "로이터 “韓 개인투자자, 학살 행위에 분노…국회 앞 근조화환”",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715134?sid=101",
-          "date": "2026.07.31. 오후 6:25"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "추경아",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "ETF 급성장에…공모펀드, 10년만에 사모 제쳐",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715127?sid=101",
-          "date": "2026.07.31. 오후 6:13"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "오귀환",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "프리미어, 한국펀드파트너스 인수 눈앞",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715125?sid=101",
-          "date": "2026.07.31. 오후 6:13"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "박승주",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "조선·정유 쌍끌이…HD현대 영업익 262% 늘어 4조1246억",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715124?sid=101",
-          "date": "2026.07.31. 오후 6:13"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "박윤예",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "\"쿠팡 1인당 10만원씩 줘야\" 개인정보유출 손해 첫 인정",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715117?sid=101",
-          "date": "2026.07.31. 오후 6:12"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김정범",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "\"쿠팡 1인당 10만원씩 줘야\" 개인정보유출 손해 첫 인정",
-          "url": "https://n.news.naver.com/mnews/article/009/0005715117?sid=101",
-          "date": "2026.07.31. 오후 6:12"
+          "title": "금호석화 2분기 장사 잘했네",
+          "url": "https://n.news.naver.com/mnews/article/009/0005718151?sid=101",
+          "date": "2026.08.07. 오후 5:53"
         }
       ],
       "top_categories": {
@@ -298,189 +238,187 @@
   ],
   "articles": [
     {
-      "title": "“하루 종일 주식창만, 롤러코스터 장세에 미칠 지경”…정신과 찾는 ‘주식 중독’ 개미들",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715421?sid=101",
+      "title": "“2030 지지율 30%대로 뚝”…부동산·증시 불만에 청년 민심 흔들",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718412?sid=101",
       "reporters": [
-        "허서윤"
+        "한수진"
       ],
-      "date": "2026.08.02. 오전 11:30",
+      "date": "2026.08.09. 오후 1:24",
       "category": "경제"
     },
     {
-      "title": "“오른 종목 찾기가 더 어려웠다”…7월 증시, 상장사 10곳 중 7곳 ‘마이너스’",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715406?sid=101",
+      "title": "삼전닉스 레버리지 막았더니 자금 몰려간 곳은…코스닥 레버리지 ‘날았다’",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718380?sid=101",
       "reporters": [
-        "최아영"
+        "한수진"
       ],
-      "date": "2026.08.02. 오전 10:39",
+      "date": "2026.08.09. 오전 10:02",
       "category": "경제"
     },
     {
-      "title": "대폭락 전쟁통에도 15% 뛰었다…LG생건, 중국 대신 이곳서 부활 [이주의 Bull기둥]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715386?sid=101",
+      "title": "“중국 때려줘서 고맙습니다 트럼프”...시퍼런 장에 주가 30% 급등한 종목 [이주의 Bull기둥]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718375?sid=101",
       "reporters": [
-        "신윤재"
+        "최근도"
       ],
-      "date": "2026.08.02. 오전 9:03",
+      "date": "2026.08.09. 오전 9:56",
       "category": "경제"
     },
     {
-      "title": "그땐 1시간 만에 완판됐는데…“반토막 난 실버바, 당분간 금보다 어렵다” [원자재로 살아남기]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715383?sid=101",
+      "title": "“주가 1000원 못 넘으면 퇴출”…코스닥 상장사 ‘살얼음판’",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718370?sid=101",
+      "reporters": [
+        "한수진"
+      ],
+      "date": "2026.08.09. 오전 9:36",
+      "category": "경제"
+    },
+    {
+      "title": "“반도체 몰빵 투자 이젠 안통해”…절반 덜어내고 ‘바이오’ 담으라는데 [여의도란도란]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718357?sid=101",
       "reporters": [
         "홍순빈"
       ],
-      "date": "2026.08.02. 오전 9:00",
+      "date": "2026.08.09. 오전 6:24",
       "category": "경제"
     },
     {
-      "title": "“폭등했는데도 아직 멀었다”…삼전닉스 목표가, ‘주가의 두 배’",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715382?sid=101",
-      "reporters": [
-        "최아영"
-      ],
-      "date": "2026.08.02. 오전 8:47",
-      "category": "경제"
-    },
-    {
-      "title": "“삼전닉스 말고 우리도 돈 쓸어담았어요”…함박웃음 짓는 증권사들",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715356?sid=101",
-      "reporters": [
-        "최아영"
-      ],
-      "date": "2026.08.01. 오후 11:16",
-      "category": "경제"
-    },
-    {
-      "title": "이제 ‘진짜’들만 남는다…‘1조원대 매물’ KDB생명 새 주인은 [M&A복덕방]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715348?sid=101",
+      "title": "블랙스톤·워버그핀커스 참전…달아오른 S&I 매각전 ‘1조 딜’ 될까 [M&A복덕방]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718334?sid=101",
       "reporters": [
         "박제완"
       ],
-      "date": "2026.08.01. 오후 9:34",
+      "date": "2026.08.08. 오후 8:58",
       "category": "경제"
     },
     {
-      "title": "“열대야도 아닌데 잠이 안온다”…7월 최악의 변동성, 8월은 괜찮을까?",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715292?sid=101",
+      "title": "60% 빠졌던 효성중공업의 반전…주가 되살린 ‘12조 수주’의 힘 [이주의 Bull기둥]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718274?sid=101",
       "reporters": [
-        "맹성규"
+        "문가영"
       ],
-      "date": "2026.08.01. 오후 1:14",
+      "date": "2026.08.08. 오후 12:57",
       "category": "경제"
     },
     {
-      "title": "“하락이 하락 불렀다, 이것 풀리면 주가 제자리”…삼전닉스 반토막의 진짜 원인 [여의도란도란]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715274?sid=101",
+      "title": "거래소 “단일종목 레버리지 ETF 심사 단축은 사실무근”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718270?sid=101",
       "reporters": [
-        "이유섭"
+        "김정석"
       ],
-      "date": "2026.08.01. 오전 9:48",
+      "date": "2026.08.08. 오전 10:57",
       "category": "경제"
     },
     {
-      "title": "엔씨, ‘아이온’ IP 앞세워 하반기 기대감 키운다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715268?sid=101",
+      "title": "“반도체 폭락은 일단락됐다”…전문가가 꼽은 ‘8월 반등’ 시그널",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718266?sid=101",
       "reporters": [
-        "게임진"
+        "털뉴스룸"
       ],
-      "date": "2026.08.01. 오전 9:13",
+      "date": "2026.08.08. 오전 10:23",
       "category": "경제"
     },
     {
-      "title": "“나흘만에 되찾았다”…애플 폭락에 시가총액 1위 복귀한 이 회사",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715247?sid=101",
+      "title": "“금값 떨어진 지금이 기회다”…골드바 쌓기 시작한 한·중 중앙은행 [원자재로 살아남기]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718241?sid=101",
       "reporters": [
-        "이상규"
+        "홍순빈"
       ],
-      "date": "2026.08.01. 오전 7:24",
+      "date": "2026.08.08. 오전 7:35",
       "category": "경제"
     },
     {
-      "title": "AI 고속도로 먼저 깐 아마존 통행세 급증…도로깔 때마다 돈 버는 삼전닉스도 함박웃음 [플러스 관심종목]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715195?sid=101",
+      "title": "美증시, 고용 악화에 금리인상 기대 후퇴…S&P500 사상최고치 마감",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718238?sid=101",
+      "reporters": [
+        "털뉴스룸"
+      ],
+      "date": "2026.08.08. 오전 6:53",
+      "category": "경제"
+    },
+    {
+      "title": "주주환원 외치고 7% 오른 마이크론…말 아끼고 17% 깎인 하이닉스",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718230?sid=101",
+      "reporters": [
+        "김정석"
+      ],
+      "date": "2026.08.08. 오전 6:07",
+      "category": "경제"
+    },
+    {
+      "title": "‘말 많은’ 생산적 금융 ISA 전면 재검토하나…이 대통령, 개편안 질타",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718222?sid=101",
+      "reporters": [
+        "전종헌",
+        "백지연"
+      ],
+      "date": "2026.08.07. 오후 11:00",
+      "category": "경제"
+    },
+    {
+      "title": "“GPU도 전력도 아니다”…AI 기업 주가 흔든 건 결국 ‘돈’ [반도체 오디세이]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718200?sid=101",
       "reporters": [
         "문일호"
       ],
-      "date": "2026.07.31. 오후 7:55",
+      "date": "2026.08.07. 오후 7:06",
       "category": "경제"
     },
     {
-      "title": "로이터 “韓 개인투자자, 학살 행위에 분노…국회 앞 근조화환”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715134?sid=101",
+      "title": "코스피 폭락 경고 8배 급증…이번엔 샌디 공포 [플러스 관심종목]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718197?sid=101",
       "reporters": [
-        "김형주"
+        "문일호"
       ],
-      "date": "2026.07.31. 오후 6:25",
+      "date": "2026.08.07. 오후 6:46",
       "category": "경제"
     },
     {
-      "title": "카지노 코스피 … 하루만에 18% 폭등",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715132?sid=101",
+      "title": "GS리테일 영업이익 28% '쑥'",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718178?sid=101",
       "reporters": [
-        "김유신",
-        "김정석"
+        "서동철"
       ],
-      "date": "2026.07.31. 오후 6:15",
+      "date": "2026.08.07. 오후 6:02",
       "category": "경제"
     },
     {
-      "title": "ETF 급성장에…공모펀드, 10년만에 사모 제쳐",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715127?sid=101",
-      "reporters": [
-        "추경아"
-      ],
-      "date": "2026.07.31. 오후 6:13",
-      "category": "경제"
-    },
-    {
-      "title": "제재 감경받은 삼성證…발행어음 인가 청신호",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715126?sid=101",
-      "reporters": [
-        "신윤재"
-      ],
-      "date": "2026.07.31. 오후 6:13",
-      "category": "경제"
-    },
-    {
-      "title": "프리미어, 한국펀드파트너스 인수 눈앞",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715125?sid=101",
+      "title": "투자 열풍 꺾이자 … 증권사 CP·전단채 발행 주춤",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718177?sid=101",
       "reporters": [
         "오귀환"
       ],
-      "date": "2026.07.31. 오후 6:13",
+      "date": "2026.08.07. 오후 6:02",
       "category": "경제"
     },
     {
-      "title": "조선·정유 쌍끌이…HD현대 영업익 262% 늘어 4조1246억",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715124?sid=101",
+      "title": "'메모리 3인방' 희비, 주주환원이 갈랐다",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718175?sid=101",
       "reporters": [
-        "박승주"
-      ],
-      "date": "2026.07.31. 오후 6:13",
-      "category": "경제"
-    },
-    {
-      "title": "\"쿠팡 1인당 10만원씩 줘야\" 개인정보유출 손해 첫 인정",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715117?sid=101",
-      "reporters": [
-        "박윤예",
-        "김정범"
-      ],
-      "date": "2026.07.31. 오후 6:12",
-      "category": "경제"
-    },
-    {
-      "title": "현기증 나는 코스피…이번엔 하루 18% 폭등",
-      "url": "https://n.news.naver.com/mnews/article/009/0005715098?sid=101",
-      "reporters": [
-        "김유신",
         "김정석"
       ],
-      "date": "2026.07.31. 오후 6:06",
+      "date": "2026.08.07. 오후 6:02",
+      "category": "경제"
+    },
+    {
+      "title": "금호석화 2분기 장사 잘했네",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718151?sid=101",
+      "reporters": [
+        "이진한"
+      ],
+      "date": "2026.08.07. 오후 5:53",
+      "category": "경제"
+    },
+    {
+      "title": "어펄마캐피탈, 아이웨어 브랜드 블루엘리펀트에 1000억 투자",
+      "url": "https://n.news.naver.com/mnews/article/009/0005718125?sid=101",
+      "reporters": [
+        "오귀환"
+      ],
+      "date": "2026.08.07. 오후 5:32",
       "category": "경제"
     }
   ],
-  "last_updated": "2026-08-02 12:38:44",
-  "date": "2026-08-02"
+  "last_updated": "2026-08-09 17:04:14",
+  "date": "2026-08-09"
 }
