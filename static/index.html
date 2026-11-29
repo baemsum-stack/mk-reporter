@@ -64,7 +64,8 @@ tr.rr:hover td{background:rgba(255,255,255,.025);cursor:pointer}
 
 <div class="tab-bar" id="TB"></div>
 
-<div class="slbl">데스크 현황 <span style="font-size:10px;font-weight:400;color:var(--text3)">최근 기사 활동 기준</span></div>
+<div class="slbl">데스크 현황 <span style="font-size:10px;font-weight:400;color:var(--text3)">최근 인사 발표 기준</span></div>
+<div class="desk-row" id="DR" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:16px"></div>
 
 <div class="status-bar">
   <div class="sdot" id="SDot"></div>
@@ -119,7 +120,7 @@ const MLABEL = {mk:'매일경제',hk:'한국경제',seoul:'서울경제',fn:'파
 const MCOLORS = {mk:'#e34948',hk:'#2a78d6',seoul:'#1baf7a',fn:'#eda100',mt:'#eb6834',edaily:'#4a3aa7',etoday:'#e87ba4'};
 const CC = ['#2a78d6','#eb6834','#1baf7a','#eda100','#e87ba4'];
 
-let cur = 'mk', reps = [], dOpen = -1, BC = null, DC = null;
+let cur = 'mk', reps = [], dOpen = -1, BC = null, DC = null, deskData = {};
 
 function buildTabs(){
   document.getElementById('TB').innerHTML = MKEYS.map(k=>`
@@ -136,8 +137,40 @@ async function sw(k){
   document.getElementById('Srch').value = '';
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
   document.getElementById('T'+k).classList.add('active');
+  renderDesk();
   clearUI();
   await loadCurrent();
+}
+
+function renderDesk(){
+  const color = MCOLORS[cur];
+  const desk = deskData[cur] || [];
+  const dr = document.getElementById('DR');
+  if(!dr) return;
+  dr.innerHTML = desk.length
+    ? desk.map(d=>`
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:13px 15px;position:relative;overflow:hidden;border-left:3px solid ${color}">
+        <div style="font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px">${d.role}</div>
+        <div style="font-size:15px;font-weight:500;margin-bottom:2px">${d.name}</div>
+        <div style="font-size:10px;color:var(--text3);margin-top:6px;padding-top:6px;border-top:1px solid var(--border)">
+          <a href="${d.src||'#'}" target="_blank" style="color:var(--text3);text-decoration:none">인사 출처 ↗</a>
+        </div>
+      </div>`).join('')
+    : '<div style="color:var(--text3);font-size:12px;padding:4px 2px">데스크 정보 로딩 중...</div>';
+}
+
+async function loadDesk(){
+  try {
+    const r = await fetch(API+'/desk?media='+cur);
+    if(!r.ok) return;
+    const d = await r.json();
+    if(d.desk && Array.isArray(d.desk)){
+      deskData[cur] = d.desk;
+    } else if(d.desk && typeof d.desk === 'object'){
+      Object.assign(deskData, d.desk);
+    }
+    renderDesk();
+  } catch(e){}
 }
 
 async function loadCurrent(){
@@ -286,8 +319,10 @@ function closeD(){ dOpen=-1; document.getElementById('DP').classList.remove('sho
 
 async function init(){
   buildTabs();
+  renderDesk();
   clearUI();
   await loadCurrent();
+  loadDesk(); // 데스크 정보는 별도로 비동기 로드
 }
 
 init();

@@ -1,13 +1,22 @@
 """
 경제지 증권부 기자 대시보드 - Render 서버
 역할: 로컬에서 collect.py로 생성된 cache/*.json 을 읽어 API 제공
-스크래핑 없음 (Naver 차단 환경)
+데스크 현황: 한국기자협회 인사 페이지 스크래핑
 """
 import os
 import json
+import re
+import time
 from datetime import datetime
 from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
+
+try:
+    import requests
+    from bs4 import BeautifulSoup
+    HAS_REQUESTS = True
+except ImportError:
+    HAS_REQUESTS = False
 
 app = Flask(__name__, static_folder="static", static_url_path="")
 CORS(app)
@@ -45,7 +54,118 @@ def load_all_cache():
     return result
 
 
+# ── 데스크 캐시 ─────────────────────────────────────────
+_desk_cache = {}
+_desk_fetched_at = 0
+DESK_TTL = 3600  # 1시간
+
+MEDIA_SEARCH_NAMES = {
+    "mk":     ["매일경제", "매경"],
+    "hk":     ["한국경제", "한경"],
+    "seoul":  ["서울경제"],
+    "fn":     ["파이낸셜뉴스", "파이낸셜"],
+    "mt":     ["머니투데이"],
+    "edaily": ["이데일리"],
+    "etoday": ["이투데이"],
+}
+
+DESK_ROLES = ["편집국장", "증권부장", "증권부 부장", "경제부장", "금융부장"]
+
+def fetch_desk_info():
+    """한국기자협회 최근 인사 기사에서 경제지 데스크 정보 파싱"""
+    if not HAS_REQUESTS:
+        return {}
+
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+    }
+
+    result = {k: [] for k in MEDIA_NAMES}
+
+    try:
+        # 한국기자협회 인사 목록 페이지
+        list_url = "https://www.journalist.or.kr/m/m_article_list_all.html?page=1&category=5"
+        r = requests.get(list_url, headers=headers, timeout=10)
+        if not r.ok:
+            return {}
+
+        soup = BeautifulSoup(r.text, "html.parser")
+        # 최근 인사 기사 링크 수집 (최대 5개)
+        links = []
+        for a in soup.select("a[href*='m_article']"):
+            href = a.get("href", "")
+            title = a.get_text(strip=True)
+            if "인사" in title and href not in links:
+                links.append(href)
+            if len(links) >= 5:
+                break
+
+        for link in links:
+            url = "https://www.journalist.or.kr" + link if link.startswith("/") else link
+            try:
+                ar = requests.get(url, headers=headers, timeout=10)
+                if not ar.ok:
+                    continue
+                asoup = BeautifulSoup(ar.text, "html.parser")
+                content = asoup.get_text(" ", strip=True)
+
+                # 각 매체별 데스크 파싱
+                for media_key, search_names in MEDIA_SEARCH_NAMES.items():
+                    for sname in search_names:
+                        # "매일경제 ... 증권부장 홍길동" 패턴 탐색
+                        for role in DESK_ROLES:
+                            pattern = rf"{re.escape(sname)}[^.]*?{re.escape(role)}\s*([가-힣]{{2,4}})"
+                            m = re.search(pattern, content)
+                            if m:
+                                name = m.group(1)
+                                # 중복 체크
+                                already = any(d["role"] == role and d["name"] == name for d in result[media_key])
+                                if not already:
+                                    result[media_key].append({
+                                        "role": role,
+                                        "name": name,
+                                        "src": url,
+                                        "ok": True,
+                                    })
+            except Exception:
+                continue
+
+        # 직함 순서 정렬 (편집국장 > 증권부장 순)
+        role_order = {r: i for i, r in enumerate(DESK_ROLES)}
+        for key in result:
+            result[key].sort(key=lambda x: role_order.get(x["role"], 99))
+
+        return result
+    except Exception:
+        return {}
+
+
+def get_desk(media_key=None):
+    global _desk_cache, _desk_fetched_at
+    now = time.time()
+    if not _desk_cache or now - _desk_fetched_at > DESK_TTL:
+        fetched = fetch_desk_info()
+        if fetched:
+            _desk_cache = fetched
+            _desk_fetched_at = now
+    if media_key:
+        return _desk_cache.get(media_key, [])
+    return _desk_cache
+
+
 # ── API ──────────────────────────────────────────────────
+
+@app.route("/api/desk")
+def api_desk():
+    """매체별 데스크 현황 (편집국장, 증권부장 등)"""
+    media_key = request.args.get("media", "")
+    if media_key:
+        if media_key not in MEDIA_NAMES:
+            return jsonify({"error": "잘못된 매체 키"}), 400
+        return jsonify({"media": media_key, "desk": get_desk(media_key)})
+    else:
+        return jsonify({"desk": get_desk()})
+
 
 @app.route("/api/media")
 def api_media():
