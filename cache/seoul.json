@@ -1,353 +1,377 @@
 {
   "reporters": [
     {
-      "name": "조수연",
+      "name": "윤지영",
+      "article_count": 19,
+      "recent_articles": [
+        {
+          "title": "민간 위원장에 김용범…자본시장 개혁 진두지휘",
+          "url": "https://www.sedaily.com/article/20119538",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "한숨 돌린 코스피…“추세 전환 단정하긴 일러” 경계감",
+          "url": "https://www.sedaily.com/article/20118454",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "금감원, 부적격 유사투자자문업체 106개 직권말소",
+          "url": "https://www.sedaily.com/article/20119179",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "금융위, 내년 공인회계사 1100명 뽑는다…올해보다 50명 줄어",
+          "url": "https://www.sedaily.com/article/20118493",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "“낮에는 학교, 밤에는 모텔 전전”…집값 오르더니 ‘집 없는 아이들’ 155만명 넘어선 美",
+          "url": "https://www.sedaily.com/article/20120390",
+          "date": "2026-11-29"
+        }
+      ],
+      "top_categories": {
+        "마켓시그널": 15,
+        "기업": 2,
+        "국제": 2
+      },
+      "recent_date": "2026-11-29"
+    },
+    {
+      "name": "이충희",
+      "article_count": 5,
+      "recent_articles": [
+        {
+          "title": "이병철 다올금융 회장, 증권 경영권 지분 판다",
+          "url": "https://www.sedaily.com/article/20118400",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "알짜 자회사마저 매각 내몰려…“엑시트 막힌 FI 지분투자 위축”",
+          "url": "https://www.sedaily.com/article/20120295",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "[단독] 중복상장 규제 역풍…한화첨단소재 판다",
+          "url": "https://www.sedaily.com/article/20120294",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "IMM·스톤브릿지 컨소시엄, SK호라이즌 펀딩 속도",
+          "url": "https://www.sedaily.com/article/20118804",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "영풍·MBK “최윤범, 1조 손실 책임져야” 고려아연 “경영 책임부터 돌아보길”",
+          "url": "https://www.sedaily.com/article/20118285",
+          "date": "2026-11-24"
+        }
+      ],
+      "top_categories": {
+        "마켓시그널": 5
+      },
+      "recent_date": "2026-11-29"
+    },
+    {
+      "name": "심우일",
       "article_count": 3,
       "recent_articles": [
         {
-          "title": "“삼전·하닉 흔들릴 때 조용히 살아남았다”...반도체 폭락에도 살아남은 의외의 종목",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647587?sid=101",
-          "date": "2026.08.01. 오후 3:36"
+          "title": "시총 미달돼도 흑자 내면 상폐 안한다",
+          "url": "https://www.sedaily.com/article/20120349",
+          "date": "2026-11-29"
         },
         {
-          "title": "“내 계좌만 왜 이래” 코스피 20% 급락에도...‘이곳’ 투자한 개미들은 웃었다",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647583?sid=101",
-          "date": "2026.08.01. 오후 3:04"
+          "title": "中 데이터센터에 ‘블랙웰 서버’ 버젓이…‘젠슨 내연녀’ 연계 기업이 확보",
+          "url": "https://www.sedaily.com/article/20120366",
+          "date": "2026-11-29"
         },
         {
-          "title": "“피크아웃 공포에 주가 ‘털썩’” 손절 고민했는데…반도체주 아직 더 갈 수 있다는 이유",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647565?sid=101",
-          "date": "2026.08.01. 오전 11:52"
+          "title": "증안펀드 ‘20조+α’…4대 금융, 1조씩 증액",
+          "url": "https://www.sedaily.com/article/20120243",
+          "date": "2026-11-29"
         }
       ],
       "top_categories": {
-        "경제": 3
+        "마켓시그널": 1,
+        "국제": 1,
+        "금융": 1
       },
-      "recent_date": ""
-    },
-    {
-      "name": "변수연",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "[부고] 조태원(대신증권 고객솔루션부장)씨 장모상",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647665?sid=101",
-          "date": "2026.08.02. 오전 10:57"
-        },
-        {
-          "title": "“상폐 막아달라” 주주들 회사로…코스닥 하루 한 곳꼴 ‘상폐 경고’[마켓시그널]",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647663?sid=101",
-          "date": "2026.08.02. 오전 10:56"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김여진",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "“설마 내 주식?” 한 달에 ‘-86%’ 최대 낙폭 기록한 종목은…국내 주식 70%가 하락",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647643?sid=101",
-          "date": "2026.08.02. 오전 8:32"
-        },
-        {
-          "title": "‘-59.95%’ 곱버스 올라탄 개미들 어쩌나…“더 떨어질 줄” 하루 만에 400억 증발",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647472?sid=101",
-          "date": "2026.07.31. 오후 10:26"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "박신원",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "반도체 오르자 전력주도 반등…효성중공업·LS ELECTRIC 20%대↑ [코주부]",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647523?sid=101",
-          "date": "2026.08.01. 오전 7:30"
-        },
-        {
-          "title": "7월 증시 폭락 후폭풍…반대매매 1000억 원 터졌다 [이런국장 저런주식]",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647515?sid=101",
-          "date": "2026.08.01. 오전 7:01"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "유현욱",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "최태원 지분 뺀 SK실트론 빅딜…공정위 논란 의식했나",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647667?sid=101",
-          "date": "2026.08.02. 오전 11:00"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "장문항",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "역대급 폭락·폭등 끝에 성적표는 ‘-1%’…8월 코스피 투자 전략은? [선데이 머니카페]",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647636?sid=101",
-          "date": "2026.08.02. 오전 7:01"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김수호",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "“도저히 못 참겠다” 10조 던진 개미…SK하닉 상한가 친 날 외인은 8.7조 매수",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647597?sid=101",
-          "date": "2026.08.01. 오후 5:00"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김기혁",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "美우주군과 10조 계약 따낸 머스크, 중국과 거리두기하나 [김기혁의 테슬라월드]",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647574?sid=101",
-          "date": "2026.08.01. 오후 2:01"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "심기문",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "현대차·기아, 칠레 한국의 거리에 순찰용 전기차 기증",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647479?sid=101",
-          "date": "2026.07.31. 오후 11:45"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김남균",
-      "article_count": 1,
-      "recent_articles": [
-        {
-          "title": "삼성증권, 거점점포 제재 ‘기관경고’…9월 발행어음 인가 청신호",
-          "url": "https://n.news.naver.com/mnews/article/011/0004647461?sid=101",
-          "date": "2026.07.31. 오후 8:27"
-        }
-      ],
-      "top_categories": {
-        "경제": 1
-      },
-      "recent_date": ""
+      "recent_date": "2026-11-29"
     }
   ],
   "articles": [
     {
-      "title": "최태원 지분 뺀 SK실트론 빅딜…공정위 논란 의식했나",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647667?sid=101",
+      "title": "‘감사정보 유출’ 삼일·안진·한영… 금융당국, 감사업무 제한",
+      "url": "https://www.sedaily.com/article/20119058",
       "reporters": [
-        "유현욱"
+        "윤지영"
       ],
-      "date": "2026.08.02. 오전 11:00",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "[부고] 조태원(대신증권 고객솔루션부장)씨 장모상",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647665?sid=101",
+      "title": "자취 감춘 ‘새내기 개미’…신규 계좌개설 92% 뚝",
+      "url": "https://www.sedaily.com/article/20120369",
       "reporters": [
-        "변수연"
+        "윤지영"
       ],
-      "date": "2026.08.02. 오전 10:57",
-      "category": "경제"
+      "date": "2026-11-29",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "“상폐 막아달라” 주주들 회사로…코스닥 하루 한 곳꼴 ‘상폐 경고’[마켓시그널]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647663?sid=101",
+      "title": "“불법 공매도 엄정대응” 당국, 합동점검 TF 운영",
+      "url": "https://www.sedaily.com/article/20118252",
       "reporters": [
-        "변수연"
+        "윤지영"
       ],
-      "date": "2026.08.02. 오전 10:56",
-      "category": "경제"
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "“설마 내 주식?” 한 달에 ‘-86%’ 최대 낙폭 기록한 종목은…국내 주식 70%가 하락",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647643?sid=101",
+      "title": "‘호재성 기사’ 이용 주식 선행매매…언론사 기자 등 과징금 50억 부과",
+      "url": "https://www.sedaily.com/article/20119016",
       "reporters": [
-        "김여진"
+        "윤지영"
       ],
-      "date": "2026.08.02. 오전 8:32",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "역대급 폭락·폭등 끝에 성적표는 ‘-1%’…8월 코스피 투자 전략은? [선데이 머니카페]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647636?sid=101",
+      "title": "투자위험 알림 서비스 앞두고…증권사 “ELS 판매 어쩌나” 속앓이",
+      "url": "https://www.sedaily.com/article/20118449",
       "reporters": [
-        "장문항"
+        "윤지영"
       ],
-      "date": "2026.08.02. 오전 7:01",
-      "category": "경제"
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "“도저히 못 참겠다” 10조 던진 개미…SK하닉 상한가 친 날 외인은 8.7조 매수",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647597?sid=101",
+      "title": "GS, 동해에 亞 최대 AIDC…허태수 회장 “지역 동반발전 모델로”",
+      "url": "https://www.sedaily.com/article/20120381",
       "reporters": [
-        "김수호"
+        "윤지영"
       ],
-      "date": "2026.08.01. 오후 5:00",
-      "category": "경제"
+      "date": "2026-11-29",
+      "category": "기업",
+      "source": "site"
     },
     {
-      "title": "“삼전·하닉 흔들릴 때 조용히 살아남았다”...반도체 폭락에도 살아남은 의외의 종목",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647587?sid=101",
+      "title": "역대급 증시 변동성에…‘액티브 ETF 규제 완화’ 내년으로",
+      "url": "https://www.sedaily.com/article/20118965",
       "reporters": [
-        "조수연"
+        "윤지영"
       ],
-      "date": "2026.08.01. 오후 3:36",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "“내 계좌만 왜 이래” 코스피 20% 급락에도...‘이곳’ 투자한 개미들은 웃었다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647583?sid=101",
+      "title": "금감원 “환매중단펀드 보유 퇴직연금 계좌, 내년부터 실물이전 가능”",
+      "url": "https://www.sedaily.com/article/20118730",
       "reporters": [
-        "조수연"
+        "윤지영"
       ],
-      "date": "2026.08.01. 오후 3:04",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "美우주군과 10조 계약 따낸 머스크, 중국과 거리두기하나 [김기혁의 테슬라월드]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647574?sid=101",
+      "title": "“이건 싸도 너무 싸잖아” 한국인들 우르르 몰려가더니…‘대마자로’ 결국 중단",
+      "url": "https://www.sedaily.com/article/20120379",
       "reporters": [
-        "김기혁"
+        "윤지영"
       ],
-      "date": "2026.08.01. 오후 2:01",
-      "category": "경제"
+      "date": "2026-11-29",
+      "category": "국제",
+      "source": "site"
     },
     {
-      "title": "“피크아웃 공포에 주가 ‘털썩’” 손절 고민했는데…반도체주 아직 더 갈 수 있다는 이유",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647565?sid=101",
+      "title": "‘모험자본 투자 플랫폼’ 출범 4개월 만…936개사 가입",
+      "url": "https://www.sedaily.com/article/20118713",
       "reporters": [
-        "조수연"
+        "윤지영"
       ],
-      "date": "2026.08.01. 오전 11:52",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "코스피 급반등 이끈 AI 훈풍…삼성·SK 일제히 상한가",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647549?sid=101",
-      "reporters": [],
-      "date": "2026.08.01. 오전 9:46",
-      "category": "경제"
-    },
-    {
-      "title": "中 AI 어디까지 왔나…美와 성능 격차 2.7%로 좁혔다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647548?sid=101",
-      "reporters": [],
-      "date": "2026.08.01. 오전 9:45",
-      "category": "세계"
-    },
-    {
-      "title": "테슬라 中사업 분리설…머스크 “논의한 적 없다”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647547?sid=101",
-      "reporters": [],
-      "date": "2026.08.01. 오전 9:45",
-      "category": "경제"
-    },
-    {
-      "title": "아마존, 분기 매출 첫 2000억달러…AI 투자 더 늘린다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647545?sid=101",
-      "reporters": [],
-      "date": "2026.08.01. 오전 9:44",
-      "category": "경제"
-    },
-    {
-      "title": "서울 아파트 공급 절벽…준공 52% 급감",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647542?sid=101",
-      "reporters": [],
-      "date": "2026.08.01. 오전 9:42",
-      "category": "경제"
-    },
-    {
-      "title": "반도체 오르자 전력주도 반등…효성중공업·LS ELECTRIC 20%대↑ [코주부]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647523?sid=101",
+      "title": "“예비 27학번은 할인해요”…테마파크부터 하이마트까지 수험생 특수잡기",
+      "url": "https://www.sedaily.com/article/20120383",
       "reporters": [
-        "박신원"
+        "윤지영"
       ],
-      "date": "2026.08.01. 오전 7:30",
-      "category": "경제"
+      "date": "2026-11-29",
+      "category": "기업",
+      "source": "site"
     },
     {
-      "title": "7월 증시 폭락 후폭풍…반대매매 1000억 원 터졌다 [이런국장 저런주식]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647515?sid=101",
+      "title": "증안펀드 추가 출자 자기자본투자로…연내 가동땐 증권사 4분기 실적 부담",
+      "url": "https://www.sedaily.com/article/20120019",
       "reporters": [
-        "박신원"
+        "윤지영"
       ],
-      "date": "2026.08.01. 오전 7:01",
-      "category": "경제"
+      "date": "2026-11-27",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "현대차·기아, 칠레 한국의 거리에 순찰용 전기차 기증",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647479?sid=101",
+      "title": "금감원 “랩어카운트 손실 피해…내부통제 강화·수수료 개선 필요”",
+      "url": "https://www.sedaily.com/article/20118234",
       "reporters": [
-        "심기문"
+        "윤지영"
       ],
-      "date": "2026.07.31. 오후 11:45",
-      "category": "경제"
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "‘-59.95%’ 곱버스 올라탄 개미들 어쩌나…“더 떨어질 줄” 하루 만에 400억 증발",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647472?sid=101",
+      "title": "“증안펀드 이르면 이달 투입 가능”…코스피200·코스닥150 투자할듯",
+      "url": "https://www.sedaily.com/article/20118439",
       "reporters": [
-        "김여진"
+        "윤지영"
       ],
-      "date": "2026.07.31. 오후 10:26",
-      "category": "경제"
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
     },
     {
-      "title": "삼성증권, 거점점포 제재 ‘기관경고’…9월 발행어음 인가 청신호",
-      "url": "https://n.news.naver.com/mnews/article/011/0004647461?sid=101",
+      "title": "민간 위원장에 김용범…자본시장 개혁 진두지휘",
+      "url": "https://www.sedaily.com/article/20119538",
       "reporters": [
-        "김남균"
+        "윤지영"
       ],
-      "date": "2026.07.31. 오후 8:27",
-      "category": "경제"
+      "date": "2026-11-26",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "한숨 돌린 코스피…“추세 전환 단정하긴 일러” 경계감",
+      "url": "https://www.sedaily.com/article/20118454",
+      "reporters": [
+        "윤지영"
+      ],
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "금감원, 부적격 유사투자자문업체 106개 직권말소",
+      "url": "https://www.sedaily.com/article/20119179",
+      "reporters": [
+        "윤지영"
+      ],
+      "date": "2026-11-26",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "금융위, 내년 공인회계사 1100명 뽑는다…올해보다 50명 줄어",
+      "url": "https://www.sedaily.com/article/20118493",
+      "reporters": [
+        "윤지영"
+      ],
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "“낮에는 학교, 밤에는 모텔 전전”…집값 오르더니 ‘집 없는 아이들’ 155만명 넘어선 美",
+      "url": "https://www.sedaily.com/article/20120390",
+      "reporters": [
+        "윤지영"
+      ],
+      "date": "2026-11-29",
+      "category": "국제",
+      "source": "site"
+    },
+    {
+      "title": "이병철 다올금융 회장, 증권 경영권 지분 판다",
+      "url": "https://www.sedaily.com/article/20118400",
+      "reporters": [
+        "이충희"
+      ],
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "알짜 자회사마저 매각 내몰려…“엑시트 막힌 FI 지분투자 위축”",
+      "url": "https://www.sedaily.com/article/20120295",
+      "reporters": [
+        "이충희"
+      ],
+      "date": "2026-11-29",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "[단독] 중복상장 규제 역풍…한화첨단소재 판다",
+      "url": "https://www.sedaily.com/article/20120294",
+      "reporters": [
+        "이충희"
+      ],
+      "date": "2026-11-29",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "IMM·스톤브릿지 컨소시엄, SK호라이즌 펀딩 속도",
+      "url": "https://www.sedaily.com/article/20118804",
+      "reporters": [
+        "이충희"
+      ],
+      "date": "2026-11-25",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "영풍·MBK “최윤범, 1조 손실 책임져야” 고려아연 “경영 책임부터 돌아보길”",
+      "url": "https://www.sedaily.com/article/20118285",
+      "reporters": [
+        "이충희"
+      ],
+      "date": "2026-11-24",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "시총 미달돼도 흑자 내면 상폐 안한다",
+      "url": "https://www.sedaily.com/article/20120349",
+      "reporters": [
+        "심우일"
+      ],
+      "date": "2026-11-29",
+      "category": "마켓시그널",
+      "source": "site"
+    },
+    {
+      "title": "中 데이터센터에 ‘블랙웰 서버’ 버젓이…‘젠슨 내연녀’ 연계 기업이 확보",
+      "url": "https://www.sedaily.com/article/20120366",
+      "reporters": [
+        "심우일"
+      ],
+      "date": "2026-11-29",
+      "category": "국제",
+      "source": "site"
+    },
+    {
+      "title": "증안펀드 ‘20조+α’…4대 금융, 1조씩 증액",
+      "url": "https://www.sedaily.com/article/20120243",
+      "reporters": [
+        "심우일"
+      ],
+      "date": "2026-11-29",
+      "category": "금융",
+      "source": "site"
     }
   ],
-  "last_updated": "2026-08-02 12:40:17",
-  "date": "2026-08-02"
+  "last_updated": "2026-11-29 21:17:08",
+  "date": "2026-11-29"
 }

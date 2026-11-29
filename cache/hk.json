@@ -1,419 +1,1363 @@
 {
   "reporters": [
     {
-      "name": "한경우",
-      "article_count": 4,
+      "name": "이슬기",
+      "article_count": 31,
       "recent_articles": [
         {
-          "title": "7월 한달간 원화값 8.81% 상승…2009년 3월 이후 최대폭",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316336?sid=101",
-          "date": "2026.08.02. 오전 9:44"
+          "title": "고위공직자 3명 중 1명은 다주택자…국회의원 '상승세'",
+          "url": "https://www.hankyung.com/article/2026112455777",
+          "date": "2026-11-24"
         },
         {
-          "title": "대체 얼마를 날린 거야…'86% 폭락' 개미들 곡소리 터졌다",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316326?sid=101",
-          "date": "2026.08.02. 오전 8:28"
+          "title": "이용철 법무장관 후보 오늘 청문회…'李대통령 공소취소' 최대 쟁점",
+          "url": "https://www.hankyung.com/article/2026112455507",
+          "date": "2026-11-24"
         },
         {
-          "title": "\"50조가 두 달 만에…\" 미장 몰려간 서학개미 '대참사'",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316319?sid=101",
-          "date": "2026.08.02. 오전 7:20"
+          "title": "\"미국 경제 번영 위해 젠슨 황 필요\"…트럼프의 결정적 역할",
+          "url": "https://www.hankyung.com/article/2026112455167",
+          "date": "2026-11-24"
         },
         {
-          "title": "삼전닉스만 믿었다가 '눈물'…급락장서 뜨는 투자법 뭐길래 [투자톡]",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316285?sid=101",
-          "date": "2026.08.01. 오후 2:48"
+          "title": "가죽 재킷 벗고 본사 등장한 젠슨 황…직원들 \"사랑해요\" 환호 [영상]",
+          "url": "https://www.hankyung.com/article/2026112455227",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "\"증거인멸 우려\"…'투표율 허위입력' 선관위 8명 중 1명 구속",
+          "url": "https://www.hankyung.com/article/2026112455037",
+          "date": "2026-11-24"
         }
       ],
       "top_categories": {
-        "경제": 4
+        "증권": 31
       },
-      "recent_date": ""
+      "recent_date": "2026-11-27"
     },
     {
-      "name": "양지윤",
-      "article_count": 3,
+      "name": "심우일",
+      "article_count": 19,
       "recent_articles": [
         {
-          "title": "'삼전닉스 싸게 살 기회'…한국 부자들 '2400억' 쓸어담았다",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316371?sid=101",
-          "date": "2026.08.02. 오후 1:45"
+          "title": "[오늘의 증권가 콜] 목표주가 42.9% 상향한 진에어 vs 50% 떨어진 파두",
+          "url": "https://www.hankyung.com/article/202611258398i",
+          "date": "2026-11-25"
         },
         {
-          "title": "\"韓 변동성 오히려 좋아\"…코스피200 커버드콜 홍콩 첫 출시",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316305?sid=101",
-          "date": "2026.08.01. 오후 8:23"
+          "title": "하락장 대비하는 초고수들…곱버스 사고 레버리지는 팔았다",
+          "url": "https://www.hankyung.com/article/202611258434i",
+          "date": "2026-11-25"
         },
         {
-          "title": "단일종목 레버리지 문턱 높이자 '풍선 효과'",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316140?sid=101",
-          "date": "2026.07.31. 오후 5:59"
+          "title": "은행株, 코스피 앞질렀지만…증권가 ‘방심 말라’ 조언 나오는 이유",
+          "url": "https://www.hankyung.com/article/202611258310i",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "금감원 \"증권사, 랩 운용·관리 미흡…관리 강화책 마련\"",
+          "url": "https://www.hankyung.com/article/202611247305i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "젠슨 황, 엔비디아 CEO 전격 복귀…이사회 만장일치 결정",
+          "url": "https://www.hankyung.com/article/2026112454041",
+          "date": "2026-11-24"
         }
       ],
       "top_categories": {
-        "경제": 3
+        "증권": 19
       },
-      "recent_date": ""
-    },
-    {
-      "name": "이수",
-      "article_count": 3,
-      "recent_articles": [
-        {
-          "title": "코스피 20% 폭락장에…'이곳'에 투자한 개미들은 웃었다",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316251?sid=101",
-          "date": "2026.08.01. 오전 8:26"
-        },
-        {
-          "title": "아마존 실적 훈풍에 상승 마감…나스닥 1%↑ [뉴욕증시 브리핑]",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316246?sid=101",
-          "date": "2026.08.01. 오전 7:43"
-        },
-        {
-          "title": "엔비디아, 나흘 만에 애플 제치고 '세계 시총 1위' 탈환",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316244?sid=101",
-          "date": "2026.08.01. 오전 7:15"
-        }
-      ],
-      "top_categories": {
-        "경제": 3
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "노정동",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "코스피, 역대 상승률 1위 대폭등…\"기술적 반등 시작\" [주간전망]",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316324?sid=101",
-          "date": "2026.08.02. 오전 8:01"
-        },
-        {
-          "title": "보완책 효과 있었나…단일종목 레버리지 거래량 '뚝' [노정동의 어쩌다 투자자]",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316266?sid=101",
-          "date": "2026.08.01. 오전 10:31"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "김익환",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "韓·美·日 '환율공조'…원·달러 1418원",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316192?sid=101",
-          "date": "2026.07.31. 오후 7:01"
-        },
-        {
-          "title": "한 달 만에 141원 '수직 낙하'…고환율 끌어내린 세 가지 요인",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316191?sid=101",
-          "date": "2026.07.31. 오후 7:01"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
+      "recent_date": "2026-11-29"
     },
     {
       "name": "황정수",
-      "article_count": 2,
+      "article_count": 19,
       "recent_articles": [
         {
-          "title": "'1500% 수익 신화' 美 레버리지 펀드의 몰락…시장은 안도했다",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316139?sid=101",
-          "date": "2026.07.31. 오후 5:59"
+          "title": "월가, 엔비디아 목표가 최대 270달러…황 복귀 효과 [젠슨 황 CEO 복귀]",
+          "url": "https://www.hankyung.com/article/202611245431i",
+          "date": "2026-11-24"
         },
         {
-          "title": "시타델 CEO 그리핀, 이번에도 저점 매수 본능?",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316136?sid=101",
-          "date": "2026.07.31. 오후 5:57"
+          "title": "엔비디아 CEO 복귀에 회사채 시장 반등…부도위험 지표 급락 [젠슨 황 CEO 복귀]",
+          "url": "https://www.hankyung.com/article/202611245409i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "젠슨 황 복귀에 美의회 반발…엔비디아 中수출 조사 압박 [젠슨 황 CEO 복귀]",
+          "url": "https://www.hankyung.com/article/202611245405i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "젠슨 황 복귀에 월가 유명 투자자들 '환호'…앤트로픽은 1%대 하락 [젠슨 황 CEO 복귀]",
+          "url": "https://www.hankyung.com/article/202611245395i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "젠슨 황 돌아오자 반도체주 13% 급등…AI 투자심리 반전 [젠슨 황 CEO 복귀]",
+          "url": "https://www.hankyung.com/article/202611245389i",
+          "date": "2026-11-24"
         }
       ],
       "top_categories": {
-        "경제": 2
+        "증권": 19
       },
-      "recent_date": ""
+      "recent_date": "2026-11-29"
     },
     {
-      "name": "전예진",
-      "article_count": 1,
+      "name": "김인엽",
+      "article_count": 13,
       "recent_articles": [
         {
-          "title": "월 9만5000원씩 국민연금 20년 부었더니…'이 정도였어?' 깜짝",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316344?sid=101",
-          "date": "2026.08.02. 오전 11:01"
+          "title": "돌아온 젠슨 황…구원자인가, 파괴자인가",
+          "url": "https://www.hankyung.com/article/2026112477591",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "돌아온 'AI 황제'에 환호…엔비디아 폭등 출발",
+          "url": "https://www.hankyung.com/article/2026112454011",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "트럼프 \"젠슨 황 잃는 게 더 큰 안보 위협…이사회 맞섰으면 재앙됐을 것\"",
+          "url": "https://www.hankyung.com/article/202611245394i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "\"GPU 예수가 돌아왔다\"…젠슨 황 복귀 반기는 실리콘밸리",
+          "url": "https://www.hankyung.com/article/202611245388i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "트럼프가 엔비디아에 직접 전화…\"우리의 천재 보호해야\"",
+          "url": "https://www.hankyung.com/article/202611245382i",
+          "date": "2026-11-24"
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 13
       },
-      "recent_date": ""
+      "recent_date": "2026-11-29"
     },
     {
-      "name": "강경주",
-      "article_count": 1,
+      "name": "전범진",
+      "article_count": 8,
       "recent_articles": [
         {
-          "title": "\"삼성전자, SK하이닉스 추월하고 1위\"…파격 전망 나왔다 [강경주의 테크X]",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316282?sid=101",
-          "date": "2026.08.01. 오후 2:01"
+          "title": "반도체에 울고, 앤트로픽에 서럽고…SK그룹주 한 달 새 238조 증발",
+          "url": "https://www.hankyung.com/article/202611250023i",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "[단독] 가상자산 영토 넓히는 금융사…절반은 \"거래소 지분 인수할 것\"",
+          "url": "https://www.hankyung.com/article/2026112503211",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "[단독] 금융사 50% \"가상자산거래소 인수 의향 있다\"",
+          "url": "https://www.hankyung.com/article/202611259221i",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "트럼프 엄포에 급락한 데이터센터株 반등…증권가 “우려 과도…저가매수 기회”",
+          "url": "https://www.hankyung.com/article/202611247024i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "젠슨 황 돌아오자 엔비디아 32% 급등…나스닥 7% 뛰며 출발",
+          "url": "https://www.hankyung.com/article/202611245376i",
+          "date": "2026-11-24"
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 8
       },
-      "recent_date": ""
+      "recent_date": "2026-11-27"
     },
     {
-      "name": "최만수",
-      "article_count": 1,
+      "name": "오현아",
+      "article_count": 7,
       "recent_articles": [
         {
-          "title": "한 달 만에 141원 '수직 낙하'…고환율 끌어내린 세 가지 요인",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316191?sid=101",
-          "date": "2026.07.31. 오후 7:01"
+          "title": "블프 '잭팟' 해외서 터졌다…폭락장에 10% 급등",
+          "url": "https://www.hankyung.com/article/202611259737i",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "\"현재 실적보단 미래 수익성\"…데이터센터 청사진으로 엇갈린 통신3사 수익성",
+          "url": "https://www.hankyung.com/article/202611259536i",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "SKT 25% 뛸 때 KT 14% 빠졌다…통신3사 주가 가른 '이것'",
+          "url": "https://www.hankyung.com/article/202611258871i",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "11일 만에 '황의 귀환'… 엔비디아 진짜 시험대는 지금부터",
+          "url": "https://www.hankyung.com/article/202611247460i",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "'깐부' 복귀에 현대오토에버 상한가…로봇·자율주행 기대까지",
+          "url": "https://www.hankyung.com/article/202611247092i",
+          "date": "2026-11-24"
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 7
       },
-      "recent_date": ""
+      "recent_date": "2026-11-26"
     },
     {
-      "name": "한명현",
-      "article_count": 1,
+      "name": "빈난새",
+      "article_count": 7,
       "recent_articles": [
         {
-          "title": "'1500% 수익 신화' 美 레버리지 펀드의 몰락…시장은 안도했다",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316139?sid=101",
-          "date": "2026.07.31. 오후 5:59"
+          "title": "주식·금·코인 다 빠지는데…월가가 찍은 '진짜 반등' 시점은 [빈난새의 빈틈없이 마켓]",
+          "url": "https://www.hankyung.com/article/202611273730i",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "단기채 늘린 NH증권, 증권주 줄하락에도 '선방'",
+          "url": "https://www.hankyung.com/article/2026112632111",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "증권주 주가 두자릿수 하락할 때...NH투자증권은 선방한 이유",
+          "url": "https://www.hankyung.com/article/202611260989i",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "하루 걸러 매수·매도 사이드카…‘진짜 반등’ 가를 네 가지 신호",
+          "url": "https://www.hankyung.com/article/202611259852i",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "젠슨 황 복귀했지만…\"AI 추격 매수 조심\" 외치는 이유 [빈난새의 빈틈없이 마켓]",
+          "url": "https://www.hankyung.com/article/202611258505i",
+          "date": "2026-11-25"
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 7
       },
-      "recent_date": ""
+      "recent_date": "2026-11-27"
     },
     {
-      "name": "고송희",
-      "article_count": 1,
+      "name": "배태웅",
+      "article_count": 5,
       "recent_articles": [
         {
-          "title": "빅테크 AI지출 확대 기조에 삼전닉스 급등…\"공포 정점은 지났다\"",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316134?sid=101",
-          "date": "2026.07.31. 오후 5:56"
+          "title": "흔들리는 증시…'안전자산' 달러·금으로 피신하라",
+          "url": "https://www.hankyung.com/article/2026112971911",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "‘안전자산’ 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
+          "url": "https://www.hankyung.com/article/202611262188i",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "함영주 회장 '채용 개입'…무죄 확정까지 8년 걸려",
+          "url": "https://www.hankyung.com/article/2026112631171",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "하나금융, 발달장애 예술가 위한 '하나 아트버스' 공모전 연다",
+          "url": "https://www.hankyung.com/article/202611263076i",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "함영주 '채용비리' 재판 8년 만에 '무죄' 확정…사법리스크 털었다",
+          "url": "https://www.hankyung.com/article/202611261786i",
+          "date": "2026-11-26"
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 5
       },
-      "recent_date": ""
+      "recent_date": "2026-11-29"
+    },
+    {
+      "name": "정소람",
+      "article_count": 4,
+      "recent_articles": [
+        {
+          "title": "고등어 한마리 5천원 육박…수입산은 1만 1천원 돌파",
+          "url": "https://www.hankyung.com/article/2026112973891",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "히딩크가 즐겨 마시던 와인인데…한국인 위해 '특별 대우'",
+          "url": "https://www.hankyung.com/article/2026112632021",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "\"물량 늘려달라\" 애원해도…최상품 원칙 고집한 명품",
+          "url": "https://www.hankyung.com/article/2026112632011",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "'검은 반도체'의 변신…임희원 셰프도 함께 한 광천김 팝업 가보니 [정소람의 핫플 스캐너]",
+          "url": "https://www.hankyung.com/article/202611250211i",
+          "date": "2026-11-25"
+        }
+      ],
+      "top_categories": {
+        "증권": 4
+      },
+      "recent_date": "2026-11-29"
     },
     {
       "name": "이선아",
-      "article_count": 1,
+      "article_count": 3,
       "recent_articles": [
         {
-          "title": "빅테크 AI지출 확대 기조에 삼전닉스 급등…\"공포 정점은 지났다\"",
-          "url": "https://n.news.naver.com/mnews/article/015/0005316134?sid=101",
-          "date": "2026.07.31. 오후 5:56"
+          "title": "코인과 다른 토큰증권, 자본시장법 적용",
+          "url": "https://www.hankyung.com/article/2026112972971",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "주식·부동산 이어 채권까지…100원 단위로 24시간 거래 가능",
+          "url": "https://www.hankyung.com/article/2026112972951",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "토크노믹스 시대 개막…'회사채 토큰' 나온다",
+          "url": "https://www.hankyung.com/article/2026112973131",
+          "date": "2026-11-29"
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 3
       },
-      "recent_date": ""
+      "recent_date": "2026-11-29"
+    },
+    {
+      "name": "양병훈",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "삼성에피스, 中 바이오텍 기술 개발 지원한다",
+          "url": "https://www.hankyung.com/article/202611274755i",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "288만 지역가입자, 건보료 4% 올라…月평균 10만원 육박",
+          "url": "https://www.hankyung.com/article/2026112633721",
+          "date": "2026-11-26"
+        }
+      ],
+      "top_categories": {
+        "증권": 2
+      },
+      "recent_date": "2026-11-27"
     }
   ],
   "articles": [
     {
-      "title": "'삼전닉스 싸게 살 기회'…한국 부자들 '2400억' 쓸어담았다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316371?sid=101",
+      "title": "[마감시황] 젠슨황發 상승분 모두 반납...코스피 6.16% 내린 4697.51 마감",
+      "url": "https://www.hankyung.com/article/202611259903i",
       "reporters": [
-        "양지윤"
+        "심우일"
       ],
-      "date": "2026.08.02. 오후 1:45",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "월 9만5000원씩 국민연금 20년 부었더니…'이 정도였어?' 깜짝",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316344?sid=101",
+      "title": "[오후시황] 코스피 6%대 하락…외국인 2.2조 던졌다",
+      "url": "https://www.hankyung.com/article/202611259565i",
       "reporters": [
-        "전예진"
+        "심우일"
       ],
-      "date": "2026.08.02. 오전 11:01",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "7월 한달간 원화값 8.81% 상승…2009년 3월 이후 최대폭",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316336?sid=101",
+      "title": "엔비디아는 팔고 美초단기채 ETF는 사고… 서학개미 초고수들 '숨고르기'",
+      "url": "https://www.hankyung.com/article/202611259429i",
       "reporters": [
-        "한경우"
+        "심우일"
       ],
-      "date": "2026.08.02. 오전 9:44",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "대체 얼마를 날린 거야…'86% 폭락' 개미들 곡소리 터졌다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316326?sid=101",
+      "title": "[오전시황] 반도체주 충격에 코스피 5.65% 급락...바이오·화장품株는 급등",
+      "url": "https://www.hankyung.com/article/202611259156i",
       "reporters": [
-        "한경우"
+        "심우일"
       ],
-      "date": "2026.08.02. 오전 8:28",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "코스피, 역대 상승률 1위 대폭등…\"기술적 반등 시작\" [주간전망]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316324?sid=101",
+      "title": "\"급락을 매수 기회로\"…초고수 투자자, 삼전닉스 담았다",
+      "url": "https://www.hankyung.com/article/202611258961i",
       "reporters": [
-        "노정동"
+        "심우일"
       ],
-      "date": "2026.08.02. 오전 8:01",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "\"50조가 두 달 만에…\" 미장 몰려간 서학개미 '대참사'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316319?sid=101",
+      "title": "[개장시황] 젠슨황 복귀發 랠리 하루만에… 코스피 '매도 사이드카' 발동",
+      "url": "https://www.hankyung.com/article/202611258688i",
       "reporters": [
-        "한경우"
+        "심우일"
       ],
-      "date": "2026.08.02. 오전 7:20",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "\"韓 변동성 오히려 좋아\"…코스피200 커버드콜 홍콩 첫 출시",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316305?sid=101",
+      "title": "[오늘의 증권가 콜] 목표주가 42.9% 상향한 진에어 vs 50% 떨어진 파두",
+      "url": "https://www.hankyung.com/article/202611258398i",
       "reporters": [
-        "양지윤"
+        "심우일"
       ],
-      "date": "2026.08.01. 오후 8:23",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "삼전닉스만 믿었다가 '눈물'…급락장서 뜨는 투자법 뭐길래 [투자톡]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316285?sid=101",
+      "title": "하락장 대비하는 초고수들…곱버스 사고 레버리지는 팔았다",
+      "url": "https://www.hankyung.com/article/202611258434i",
       "reporters": [
-        "한경우"
+        "심우일"
       ],
-      "date": "2026.08.01. 오후 2:48",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "\"삼성전자, SK하이닉스 추월하고 1위\"…파격 전망 나왔다 [강경주의 테크X]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316282?sid=101",
+      "title": "은행株, 코스피 앞질렀지만…증권가 ‘방심 말라’ 조언 나오는 이유",
+      "url": "https://www.hankyung.com/article/202611258310i",
       "reporters": [
-        "강경주"
+        "심우일"
       ],
-      "date": "2026.08.01. 오후 2:01",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "\"얼마나 빠졌나 묻지 마라\"…폭락장에서 봐야 할 '이것' [이주영의 시장을 꿰뚫는 기술]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316275?sid=101",
-      "reporters": [],
-      "date": "2026.08.01. 오후 12:48",
-      "category": "경제"
-    },
-    {
-      "title": "보완책 효과 있었나…단일종목 레버리지 거래량 '뚝' [노정동의 어쩌다 투자자]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316266?sid=101",
+      "title": "금감원 \"증권사, 랩 운용·관리 미흡…관리 강화책 마련\"",
+      "url": "https://www.hankyung.com/article/202611247305i",
       "reporters": [
-        "노정동"
+        "심우일"
       ],
-      "date": "2026.08.01. 오전 10:31",
-      "category": "경제"
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "코스피 20% 폭락장에…'이곳'에 투자한 개미들은 웃었다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316251?sid=101",
+      "title": "젠슨 황, 엔비디아 CEO 전격 복귀…이사회 만장일치 결정",
+      "url": "https://www.hankyung.com/article/2026112454041",
       "reporters": [
-        "이수"
+        "심우일"
       ],
-      "date": "2026.08.01. 오전 8:26",
-      "category": "경제"
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "아마존 실적 훈풍에 상승 마감…나스닥 1%↑ [뉴욕증시 브리핑]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316246?sid=101",
+      "title": "金, 고점 대비 30% 뚝…월가선 바닥론 솔솔",
+      "url": "https://www.hankyung.com/article/2026112753871",
       "reporters": [
-        "이수"
+        "빈난새"
       ],
-      "date": "2026.08.01. 오전 7:43",
-      "category": "경제"
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "엔비디아, 나흘 만에 애플 제치고 '세계 시총 1위' 탈환",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316244?sid=101",
+      "title": "연초보다 30% 빠진 금값…월가서 '바닥론' 솔솔",
+      "url": "https://www.hankyung.com/article/202611274718i",
       "reporters": [
-        "이수"
+        "빈난새"
       ],
-      "date": "2026.08.01. 오전 7:15",
-      "category": "경제"
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "韓·美·日 '환율공조'…원·달러 1418원",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316192?sid=101",
+      "title": "주식·금·코인 다 빠지는데…월가가 찍은 '진짜 반등' 시점은 [빈난새의 빈틈없이 마켓]",
+      "url": "https://www.hankyung.com/article/202611273730i",
       "reporters": [
-        "김익환"
+        "빈난새"
       ],
-      "date": "2026.07.31. 오후 7:01",
-      "category": "경제"
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "한 달 만에 141원 '수직 낙하'…고환율 끌어내린 세 가지 요인",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316191?sid=101",
+      "title": "단기채 늘린 NH증권, 증권주 줄하락에도 '선방'",
+      "url": "https://www.hankyung.com/article/2026112632111",
       "reporters": [
-        "김익환",
-        "최만수"
+        "빈난새"
       ],
-      "date": "2026.07.31. 오후 7:01",
-      "category": "경제"
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "단일종목 레버리지 문턱 높이자 '풍선 효과'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316140?sid=101",
+      "title": "증권주 주가 두자릿수 하락할 때...NH투자증권은 선방한 이유",
+      "url": "https://www.hankyung.com/article/202611260989i",
       "reporters": [
-        "양지윤"
+        "빈난새"
       ],
-      "date": "2026.07.31. 오후 5:59",
-      "category": "경제"
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "'1500% 수익 신화' 美 레버리지 펀드의 몰락…시장은 안도했다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316139?sid=101",
+      "title": "하루 걸러 매수·매도 사이드카…‘진짜 반등’ 가를 네 가지 신호",
+      "url": "https://www.hankyung.com/article/202611259852i",
       "reporters": [
-        "황정수",
-        "한명현"
+        "빈난새"
       ],
-      "date": "2026.07.31. 오후 5:59",
-      "category": "경제"
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "시타델 CEO 그리핀, 이번에도 저점 매수 본능?",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316136?sid=101",
+      "title": "젠슨 황 복귀했지만…\"AI 추격 매수 조심\" 외치는 이유 [빈난새의 빈틈없이 마켓]",
+      "url": "https://www.hankyung.com/article/202611258505i",
+      "reporters": [
+        "빈난새"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "삼성에피스, 中 바이오텍 기술 개발 지원한다",
+      "url": "https://www.hankyung.com/article/202611274755i",
+      "reporters": [
+        "양병훈"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "288만 지역가입자, 건보료 4% 올라…月평균 10만원 육박",
+      "url": "https://www.hankyung.com/article/2026112633721",
+      "reporters": [
+        "양병훈"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "바이오·로봇·배터리 급등…코스닥 간만에 웃었다",
+      "url": "https://www.hankyung.com/article/2026112753921",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "'증안펀드 증액' 기대에 코스닥 급등",
+      "url": "https://www.hankyung.com/article/2026112754441",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "증안펀드 기대에 코스닥 8.13% 급등…바이오·로봇이 이끌고 2차전지·반도체가 밀었다",
+      "url": "https://www.hankyung.com/article/202611275241i",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "반도체에 울고, 앤트로픽에 서럽고…SK그룹주 한 달 새 238조 증발",
+      "url": "https://www.hankyung.com/article/202611250023i",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[단독] 가상자산 영토 넓히는 금융사…절반은 \"거래소 지분 인수할 것\"",
+      "url": "https://www.hankyung.com/article/2026112503211",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[단독] 금융사 50% \"가상자산거래소 인수 의향 있다\"",
+      "url": "https://www.hankyung.com/article/202611259221i",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "트럼프 엄포에 급락한 데이터센터株 반등…증권가 “우려 과도…저가매수 기회”",
+      "url": "https://www.hankyung.com/article/202611247024i",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "젠슨 황 돌아오자 엔비디아 32% 급등…나스닥 7% 뛰며 출발",
+      "url": "https://www.hankyung.com/article/202611245376i",
+      "reporters": [
+        "전범진"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "흔들리는 증시…'안전자산' 달러·금으로 피신하라",
+      "url": "https://www.hankyung.com/article/2026112971911",
+      "reporters": [
+        "배태웅"
+      ],
+      "date": "2026-11-29",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "‘안전자산’ 금의 배신…금리 인상 공포에 고점 대비 33% 급락",
+      "url": "https://www.hankyung.com/article/202611262188i",
+      "reporters": [
+        "배태웅"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "함영주 회장 '채용 개입'…무죄 확정까지 8년 걸려",
+      "url": "https://www.hankyung.com/article/2026112631171",
+      "reporters": [
+        "배태웅"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "하나금융, 발달장애 예술가 위한 '하나 아트버스' 공모전 연다",
+      "url": "https://www.hankyung.com/article/202611263076i",
+      "reporters": [
+        "배태웅"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "함영주 '채용비리' 재판 8년 만에 '무죄' 확정…사법리스크 털었다",
+      "url": "https://www.hankyung.com/article/202611261786i",
+      "reporters": [
+        "배태웅"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"새 아파트에 4억까지 받는다고?\"…집주인들 조용히 웃는 동네 [이슬기의 새집다오]",
+      "url": "https://www.hankyung.com/article/2026112738476",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "'디에이치 반포124' 출격…12월 전국 2.4만 가구 일반분양",
+      "url": "https://www.hankyung.com/article/2026112738156",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"10년 살아보고 분양 결정하세요\"…포스코이앤씨, 더샵일산센트로 공급",
+      "url": "https://www.hankyung.com/article/2026112613716",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "SK에코플랜트, 오픈이노베이션 공모전…냉각·전력·AI 설계 기술 발굴",
+      "url": "https://www.hankyung.com/article/2026112613056",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"택지 싸도 소용없다\"…지방 '국민평형' 분양가도 5억 돌파",
+      "url": "https://www.hankyung.com/article/2026112612256",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"걸어서 배달하세요\"…한국 최고가 아파트서 벌어진 일 [현장+]",
+      "url": "https://www.hankyung.com/article/2026112500296",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "로봇이 현장 순찰하고 AI가 낙상 감지…LH, 스마트기술 선봬",
+      "url": "https://www.hankyung.com/article/2026112590406",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "비만 이어 '암'도 정복할까…'마운자로' 제약사 릴리 \"5년 내 시판\"",
+      "url": "https://www.hankyung.com/article/2026112468617",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "이용철, 李대통령 공소 취소 질문에 \"무리한 지휘 않겠다\"",
+      "url": "https://www.hankyung.com/article/2026112467757",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "도로 달리다가 하늘로 '붕'…중국이 만든 '날개 없는 車' [영상]",
+      "url": "https://www.hankyung.com/article/2026112466497",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "목동역 인근 고층건물 화재 발생…1명 사망·5명 부상",
+      "url": "https://www.hankyung.com/article/2026112466677",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[속보] 신세계백화점 폭파 협박범 검거, 울산 사는 중학생으로 확인",
+      "url": "https://www.hankyung.com/article/2026112466487",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "李대통령 \"부동산시장 조정 예측…'미분양 불안' 해소해줘야\"",
+      "url": "https://www.hankyung.com/article/2026112464937",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"잠 잘 오길래 샀다\"는데…알고 보니 태국 신종 마약",
+      "url": "https://www.hankyung.com/article/2026112464127",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "李대통령 \"12·3 국가기념일 '국민주권의 날'로 지정\"",
+      "url": "https://www.hankyung.com/article/2026112462907",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"매 교시 안경·복장 검사\"…고등학교 내신도 '수능급' 철통 감독",
+      "url": "https://www.hankyung.com/article/2026112462357",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[속보] 李대통령 \"종교활동 빙자 불법행위…실효적 조치 검토해야\"",
+      "url": "https://www.hankyung.com/article/2026112462517",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "전쟁 장기화에 무너지는 러시아 군인…유출된 사망증명서 '충격'",
+      "url": "https://www.hankyung.com/article/2026112461157",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "러 군용기 동해 KADIZ 진입 후 이탈…울릉군에 한때 경계경보 [종합]",
+      "url": "https://www.hankyung.com/article/2026112460127",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[속보] 경북도, 울릉 경보해제 문자에 훈련용 '북한 항공기' 문구 잘못 사용",
+      "url": "https://www.hankyung.com/article/2026112458407",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "젠슨황 복귀 밀어붙인 트럼프, 엔비디아 급등에 보유 주식 '잭팟'",
+      "url": "https://www.hankyung.com/article/2026112457787",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[속보] 軍 \"러 군용기 울릉도 근접에 경계경보 발령…영공침범 없어\"",
+      "url": "https://www.hankyung.com/article/2026112457627",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[속보] 軍 \"북한 항공기 아닌 러 군용기 수대 동해 KADIZ 진입\"",
+      "url": "https://www.hankyung.com/article/2026112457317",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "오늘 낮부터 평년 밑도는 본격 강추위…내일 아침 최저 영하 8도",
+      "url": "https://www.hankyung.com/article/2026112456757",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "[속보] 북한 항공기 추정 비행체 영공 침범…울릉군 지역에 위급 문자",
+      "url": "https://www.hankyung.com/article/2026112456677",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "'서울 지하철 멈춰설라'…노사 오늘 최종 교섭서 담판",
+      "url": "https://www.hankyung.com/article/2026112455987",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "고위공직자 3명 중 1명은 다주택자…국회의원 '상승세'",
+      "url": "https://www.hankyung.com/article/2026112455777",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "이용철 법무장관 후보 오늘 청문회…'李대통령 공소취소' 최대 쟁점",
+      "url": "https://www.hankyung.com/article/2026112455507",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"미국 경제 번영 위해 젠슨 황 필요\"…트럼프의 결정적 역할",
+      "url": "https://www.hankyung.com/article/2026112455167",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "가죽 재킷 벗고 본사 등장한 젠슨 황…직원들 \"사랑해요\" 환호 [영상]",
+      "url": "https://www.hankyung.com/article/2026112455227",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"증거인멸 우려\"…'투표율 허위입력' 선관위 8명 중 1명 구속",
+      "url": "https://www.hankyung.com/article/2026112455037",
+      "reporters": [
+        "이슬기"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"AI 순환금융 속 '숨은 부채' 경계…韓 중소형주는 저평가\"",
+      "url": "https://www.hankyung.com/article/2026112972621",
       "reporters": [
         "황정수"
       ],
-      "date": "2026.07.31. 오후 5:57",
-      "category": "경제"
+      "date": "2026-11-29",
+      "category": "증권",
+      "source": "hankyung"
     },
     {
-      "title": "빅테크 AI지출 확대 기조에 삼전닉스 급등…\"공포 정점은 지났다\"",
-      "url": "https://n.news.naver.com/mnews/article/015/0005316134?sid=101",
+      "title": "뉴욕·상하이 증시…美증시, 對중국 AI칩 규제가 변수",
+      "url": "https://www.hankyung.com/article/2026112971971",
       "reporters": [
-        "고송희",
-        "이선아"
+        "황정수"
       ],
-      "date": "2026.07.31. 오후 5:56",
-      "category": "경제"
+      "date": "2026-11-29",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "'월가의 암살자' 파미 콰디르, 그가 찍은 한국 중소형주는 '이것'",
+      "url": "https://www.hankyung.com/article/202611296316i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-29",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"한강뷰 좋아하는 한국인들\"…뉴욕 부동산 여왕의 뜻밖의 조언 [황정수의 인(人) 뉴욕]",
+      "url": "https://www.hankyung.com/article/202611285697i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-28",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "美 증시 장중 급락 후 회복…AI·금리 불안 여전 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202611260827i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "AI 투자 신뢰 흔들린 월가…나스닥 4% 넘게 낙폭 확대 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202611260727i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "美 10월 근원 PCE 물가 3.3%…내년 추가 긴축 압박",
+      "url": "https://www.hankyung.com/article/202611250680i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "엔비디아 시간외 6% 급락…美 물가·관세 충격에 AI株 휘청 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202611250671i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "상장 4거래일 만에…앤트로픽, 공모가 붕괴",
+      "url": "https://www.hankyung.com/article/2026112502821",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "AI 안전성 우려에 관세 악재까지…앤트로픽 공모가 밑돌아 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202611258194i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "월가의 AI 투자 선별…엔비디아·스페이스X 긍정 평가 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202611248041i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "엔비디아 개장 전 거래 반락…나스닥 선물 2.1%↓ [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202611248036i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "황 살린 '실리콘밸리 워룸'…백악관 움직였다",
+      "url": "https://www.hankyung.com/article/2026112477071",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "엔비디아 31% 급등에 美증시 환호…다우 1448P 상승 [젠슨 황 CEO 복귀]",
+      "url": "https://www.hankyung.com/article/202611245513i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "월가, 엔비디아 목표가 최대 270달러…황 복귀 효과 [젠슨 황 CEO 복귀]",
+      "url": "https://www.hankyung.com/article/202611245431i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "엔비디아 CEO 복귀에 회사채 시장 반등…부도위험 지표 급락 [젠슨 황 CEO 복귀]",
+      "url": "https://www.hankyung.com/article/202611245409i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "젠슨 황 복귀에 美의회 반발…엔비디아 中수출 조사 압박 [젠슨 황 CEO 복귀]",
+      "url": "https://www.hankyung.com/article/202611245405i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "젠슨 황 복귀에 월가 유명 투자자들 '환호'…앤트로픽은 1%대 하락 [젠슨 황 CEO 복귀]",
+      "url": "https://www.hankyung.com/article/202611245395i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "젠슨 황 돌아오자 반도체주 13% 급등…AI 투자심리 반전 [젠슨 황 CEO 복귀]",
+      "url": "https://www.hankyung.com/article/202611245389i",
+      "reporters": [
+        "황정수"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"실패에 얽매이면 혁신 못해…韓, 이젠 퍼스트 무버의 야망 가져야\"",
+      "url": "https://www.hankyung.com/article/2026112972631",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-29",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "중국이 쓰던 GPU, 미국에 쏟아진다…젠슨 황 스캔들의 나비효과 [김인엽의 AI프런티어]",
+      "url": "https://www.hankyung.com/article/202611274543i",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"없어서 못 판다더니 웬일\"…반도체 시장에 심상찮은 신호",
+      "url": "https://www.hankyung.com/article/2026112754081",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "미국도 벌벌 떨게 하더니…잘나가던 중국 AI '뜻밖의 근황'",
+      "url": "https://www.hankyung.com/article/2026112754071",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-27",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "구로공단서 실리콘밸리로…\"韓제조업과 美기술 잇겠다\"",
+      "url": "https://www.hankyung.com/article/2026112632151",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "“블랙프라이데이 쇼핑도 AI로”…빅테크 ‘쇼핑 에이전트’ 전쟁",
+      "url": "https://www.hankyung.com/article/202611262276i",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "1인 체제 리더십 금 간 젠슨 황…엔비디아 '산 넘어 산'",
+      "url": "https://www.hankyung.com/article/2026112502261",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"젠슨 황 컴백 도운 트럼프…엔비디아 지분 요구할 수도\"",
+      "url": "https://www.hankyung.com/article/2026112477061",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "돌아온 젠슨 황…구원자인가, 파괴자인가",
+      "url": "https://www.hankyung.com/article/2026112477591",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "돌아온 'AI 황제'에 환호…엔비디아 폭등 출발",
+      "url": "https://www.hankyung.com/article/2026112454011",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "트럼프 \"젠슨 황 잃는 게 더 큰 안보 위협…이사회 맞섰으면 재앙됐을 것\"",
+      "url": "https://www.hankyung.com/article/202611245394i",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"GPU 예수가 돌아왔다\"…젠슨 황 복귀 반기는 실리콘밸리",
+      "url": "https://www.hankyung.com/article/202611245388i",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "트럼프가 엔비디아에 직접 전화…\"우리의 천재 보호해야\"",
+      "url": "https://www.hankyung.com/article/202611245382i",
+      "reporters": [
+        "김인엽"
+      ],
+      "date": "2026-11-24",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "고등어 한마리 5천원 육박…수입산은 1만 1천원 돌파",
+      "url": "https://www.hankyung.com/article/2026112973891",
+      "reporters": [
+        "정소람"
+      ],
+      "date": "2026-11-29",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "히딩크가 즐겨 마시던 와인인데…한국인 위해 '특별 대우'",
+      "url": "https://www.hankyung.com/article/2026112632021",
+      "reporters": [
+        "정소람"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "\"물량 늘려달라\" 애원해도…최상품 원칙 고집한 명품",
+      "url": "https://www.hankyung.com/article/2026112632011",
+      "reporters": [
+        "정소람"
+      ],
+      "date": "2026-11-26",
+      "category": "증권",
+      "source": "hankyung"
+    },
+    {
+      "title": "'검은 반도체'의 변신…임희원 셰프도 함께 한 광천김 팝업 가보니 [정소람의 핫플 스캐너]",
+      "url": "https://www.hankyung.com/article/202611250211i",
+      "reporters": [
+        "정소람"
+      ],
+      "date": "2026-11-25",
+      "category": "증권",
+      "source": "hankyung"
     }
   ],
-  "last_updated": "2026-08-02 14:56:48",
-  "date": "2026-08-02"
+  "last_updated": "2026-11-29 21:13:20",
+  "date": "2026-11-29"
 }

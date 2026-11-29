@@ -1,424 +1,1833 @@
 {
   "reporters": [
     {
-      "name": "한수진",
-      "article_count": 3,
+      "name": "신윤재",
+      "article_count": 12,
       "recent_articles": [
         {
-          "title": "“2030 지지율 30%대로 뚝”…부동산·증시 불만에 청년 민심 흔들",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718412?sid=101",
-          "date": "2026.08.09. 오후 1:24"
+          "title": "“삼전닉스보다 네가 효자다”…환율·블프·한중FTA ‘겹호재’ 에이피알 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769161",
+          "date": ""
         },
         {
-          "title": "삼전닉스 레버리지 막았더니 자금 몰려간 곳은…코스닥 레버리지 ‘날았다’",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718380?sid=101",
-          "date": "2026.08.09. 오전 10:02"
+          "title": "예탁자금 5개월새 88조 줄어 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768988",
+          "date": ""
         },
         {
-          "title": "“주가 1000원 못 넘으면 퇴출”…코스닥 상장사 ‘살얼음판’",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718370?sid=101",
-          "date": "2026.08.09. 오전 9:36"
+          "title": "금감원, 종투사 모험자본 인정범위 확대 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768959",
+          "date": ""
+        },
+        {
+          "title": "AI쇼크 현실로…“신입 회계사 채용 수요 매년 최대 8.5% 감소” - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768642",
+          "date": ""
+        },
+        {
+          "title": "급락장 뚫고 … 에이피알 나홀로 웃었다 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768956",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 3
+        "증권": 12
       },
       "recent_date": ""
     },
     {
-      "name": "김정석",
-      "article_count": 3,
+      "name": "이상규 기자",
+      "article_count": 10,
       "recent_articles": [
         {
-          "title": "거래소 “단일종목 레버리지 ETF 심사 단축은 사실무근”",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718270?sid=101",
-          "date": "2026.08.08. 오전 10:57"
+          "title": "한미사이언스 주주 DXVX, 대표이사·감사위원장 배임 혐의 고소 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768720",
+          "date": ""
         },
         {
-          "title": "주주환원 외치고 7% 오른 마이크론…말 아끼고 17% 깎인 하이닉스",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718230?sid=101",
-          "date": "2026.08.08. 오전 6:07"
+          "title": "비씨월드제약, KPC ESG 진단 종합 ‘A등급’…사회 부문 노동·안전보건 ‘A+’ - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768724",
+          "date": ""
         },
         {
-          "title": "'메모리 3인방' 희비, 주주환원이 갈랐다",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718175?sid=101",
-          "date": "2026.08.07. 오후 6:02"
+          "title": "삼기에너지솔루션즈, 과기부 국책과제 UGV용 배터리팩 공급…방산 진출 본격화 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768553",
+          "date": ""
+        },
+        {
+          "title": "뉴온, ‘목련꽃봉오리추출물’ 담은 잇몸 건기식 ‘잇몸탄탄’ 출시 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768704",
+          "date": ""
+        },
+        {
+          "title": "디에스엠, 기업 단체 수요로 ‘9.81파크 제주’ 평일 가동률 개선…인천공항으로 확장 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768506",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 3
+        "증권": 10
       },
       "recent_date": ""
     },
     {
-      "name": "홍순빈",
-      "article_count": 2,
+      "name": "김송현",
+      "article_count": 8,
       "recent_articles": [
         {
-          "title": "“반도체 몰빵 투자 이젠 안통해”…절반 덜어내고 ‘바이오’ 담으라는데 [여의도란도란]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718357?sid=101",
-          "date": "2026.08.09. 오전 6:24"
+          "title": "ETF 10년새 23배 성장…자본硏 “액티브 ETF 규제 완화해야” - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769513",
+          "date": ""
         },
         {
-          "title": "“금값 떨어진 지금이 기회다”…골드바 쌓기 시작한 한·중 중앙은행 [원자재로 살아남기]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718241?sid=101",
-          "date": "2026.08.08. 오전 7:35"
+          "title": "\"ETF 대형주 쏠림 막으려면 액티브형 규제 완화해야\" - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769678",
+          "date": ""
+        },
+        {
+          "title": "제 역할 전혀 못하는 ETF…AI·반도체만 담고 투자자는 단타 친다 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769738",
+          "date": ""
+        },
+        {
+          "title": "한은 금리 인상은 선반영…금융지주 주가 일제히 하락 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769289",
+          "date": ""
+        },
+        {
+          "title": "증시 구원투수 ‘증안펀드’ 안통한다?…“그럼 2배로” 확대나선 대만 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768491",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 2
+        "증권": 8
       },
       "recent_date": ""
     },
     {
-      "name": "털뉴스룸",
-      "article_count": 2,
+      "name": "한창호",
+      "article_count": 7,
       "recent_articles": [
         {
-          "title": "“반도체 폭락은 일단락됐다”…전문가가 꼽은 ‘8월 반등’ 시그널",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718266?sid=101",
-          "date": "2026.08.08. 오전 10:23"
+          "title": "비트코인 채굴 적자 수렁…채굴기업, 손절매 나서 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769679",
+          "date": ""
         },
         {
-          "title": "美증시, 고용 악화에 금리인상 기대 후퇴…S&P500 사상최고치 마감",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718238?sid=101",
-          "date": "2026.08.08. 오전 6:53"
+          "title": "“비트코인, 이제 채굴원가도 안 나와”…캐는 기업들도 두 손 들었다 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769304",
+          "date": ""
+        },
+        {
+          "title": "삼성전기, 1조7000억원 자사주 전량 소각 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769041",
+          "date": ""
+        },
+        {
+          "title": "“수익률 1.5%인데 1등입니다”…코스피 반토막 버텼다는 이 업종 [오늘 나온 보고서] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768528",
+          "date": ""
+        },
+        {
+          "title": "FTX 사태 때 악몽 떠오르네…비트코인, 끝모를 추락 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768629",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 2
+        "증권": 7
       },
       "recent_date": ""
     },
     {
-      "name": "문일호",
-      "article_count": 2,
+      "name": "이호준",
+      "article_count": 6,
       "recent_articles": [
         {
-          "title": "“GPU도 전력도 아니다”…AI 기업 주가 흔든 건 결국 ‘돈’ [반도체 오디세이]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718200?sid=101",
-          "date": "2026.08.07. 오후 7:06"
+          "title": "“올해 풀리는 돈만 6조원, 내 몫도 좀 챙겨볼까”…배당·분배금 수익 ‘조준’ - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770281",
+          "date": ""
         },
         {
-          "title": "코스피 폭락 경고 8배 급증…이번엔 샌디 공포 [플러스 관심종목]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718197?sid=101",
-          "date": "2026.08.07. 오후 6:46"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "오귀환",
-      "article_count": 2,
-      "recent_articles": [
-        {
-          "title": "투자 열풍 꺾이자 … 증권사 CP·전단채 발행 주춤",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718177?sid=101",
-          "date": "2026.08.07. 오후 6:02"
+          "title": "ETF '복붙'… 10개 중 4개 편입비중 70% 겹쳐 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770500",
+          "date": ""
         },
         {
-          "title": "어펄마캐피탈, 아이웨어 브랜드 블루엘리펀트에 1000억 투자",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718125?sid=101",
-          "date": "2026.08.07. 오후 5:32"
-        }
-      ],
-      "top_categories": {
-        "경제": 2
-      },
-      "recent_date": ""
-    },
-    {
-      "name": "최근도",
-      "article_count": 1,
-      "recent_articles": [
+          "title": "ETF도 '위험회피'… 파킹형·커버드콜 사들여 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768958",
+          "date": ""
+        },
         {
-          "title": "“중국 때려줘서 고맙습니다 트럼프”...시퍼런 장에 주가 30% 급등한 종목 [이주의 Bull기둥]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718375?sid=101",
-          "date": "2026.08.09. 오전 9:56"
+          "title": "“AI ETF 들어간 동료들, 말을 잃었습니다”…와중에 인기있는 상품은 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769099",
+          "date": ""
+        },
+        {
+          "title": "“종목단타 위험하대서 ETF 갔는데”…17%가 상장 5년내 상폐됐다 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768477",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 6
       },
       "recent_date": ""
     },
     {
       "name": "박제완",
-      "article_count": 1,
+      "article_count": 6,
       "recent_articles": [
         {
-          "title": "블랙스톤·워버그핀커스 참전…달아오른 S&I 매각전 ‘1조 딜’ 될까 [M&A복덕방]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718334?sid=101",
-          "date": "2026.08.08. 오후 8:58"
+          "title": "브랜드501 인수한 에이피알…증권가 “인수가 3900억은 솔직히” [오늘 나온 보고서] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769794",
+          "date": ""
+        },
+        {
+          "title": "IMM컨소, 12년 보유 끝 현대LNG해운 매각 마무리 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769518",
+          "date": ""
+        },
+        {
+          "title": "대신PE, 진우엔지니어링 500억 EB 인수…국민성장펀드 첫 투자 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769216",
+          "date": ""
+        },
+        {
+          "title": "홈플러스 매각에 1곳 인수의향서 제출…인수여력이 관건 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769429",
+          "date": ""
+        },
+        {
+          "title": "“폭락장이요? 모르겠는데요”…신고가 찍고 내년엔 더 좋다는 코스맥스 [오늘 나온 보고서] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769199",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 6
       },
       "recent_date": ""
     },
     {
-      "name": "문가영",
-      "article_count": 1,
+      "name": "정재원",
+      "article_count": 6,
       "recent_articles": [
         {
-          "title": "60% 빠졌던 효성중공업의 반전…주가 되살린 ‘12조 수주’의 힘 [이주의 Bull기둥]",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718274?sid=101",
-          "date": "2026.08.08. 오후 12:57"
+          "title": "[단독] 국민연금, 주주제안 찬성률 69%…글로벌연기금 중 가장 높아 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770384",
+          "date": ""
+        },
+        {
+          "title": "국민연금, 美캘퍼스보다 주주제안 찬성률 높았다 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770531",
+          "date": ""
+        },
+        {
+          "title": "[속보] 국민연금 9월말 기준수익률 연초대비 13% - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770122",
+          "date": ""
+        },
+        {
+          "title": "에스텍 '헐값 공개매수' 논란 … 日 대주주에 태클 건 美 투자사 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769659",
+          "date": ""
+        },
+        {
+          "title": "주식으로 돈 벌기, 내년에도 쉽지 않다...눈높이 확 낮춰버린 월가 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769215",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 6
       },
       "recent_date": ""
     },
     {
-      "name": "전종헌",
-      "article_count": 1,
+      "name": "정석환",
+      "article_count": 6,
       "recent_articles": [
         {
-          "title": "‘말 많은’ 생산적 금융 ISA 전면 재검토하나…이 대통령, 개편안 질타",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718222?sid=101",
-          "date": "2026.08.07. 오후 11:00"
+          "title": "시총 미달해도 … 이익 내면 상폐 면제 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770530",
+          "date": ""
+        },
+        {
+          "title": "'마스가'에 취했던 조선업…눈높이 하향 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770502",
+          "date": ""
+        },
+        {
+          "title": "삼성SDI도 1.4조원 자사주 전량 소각 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769680",
+          "date": ""
+        },
+        {
+          "title": "이틀에 한 번 꼴로 사이드카 울렸다…널뛰는 코스피에 개미들 ‘공황’ - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769084",
+          "date": ""
+        },
+        {
+          "title": "작년 5회였는데…올해 102회, 이틀에 한번꼴 울린 사이드카 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768987",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 6
       },
       "recent_date": ""
     },
     {
-      "name": "백지연",
-      "article_count": 1,
+      "name": "오귀환",
+      "article_count": 6,
       "recent_articles": [
         {
-          "title": "‘말 많은’ 생산적 금융 ISA 전면 재검토하나…이 대통령, 개편안 질타",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718222?sid=101",
-          "date": "2026.08.07. 오후 11:00"
+          "title": "美 세포배양 로봇社 셀트리오, 韓 상장 속도 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770110",
+          "date": ""
+        },
+        {
+          "title": "더시에나는 왜 골프존카운티를 인수하려 하나 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769888",
+          "date": ""
+        },
+        {
+          "title": "'4조대어' SK팜테코, 소수지분 매각 본격화 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769657",
+          "date": ""
+        },
+        {
+          "title": "H&L어드밴스드, 1조원 조달 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768962",
+          "date": ""
+        },
+        {
+          "title": "SK, SK에코플랜트 장외매수…지분율 98.2%로 확대 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768866",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 6
       },
       "recent_date": ""
     },
     {
-      "name": "서동철",
-      "article_count": 1,
+      "name": "이지안",
+      "article_count": 3,
       "recent_articles": [
         {
-          "title": "GS리테일 영업이익 28% '쑥'",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718178?sid=101",
-          "date": "2026.08.07. 오후 6:02"
+          "title": "'외국인 쇼핑' 효과 본 무신사 … 매출 34% 증가하며 실적 잔치 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770080",
+          "date": ""
+        },
+        {
+          "title": "무신사, 3분기 누적 매출 역대 최대…영업익 67% 급증 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769843",
+          "date": ""
+        },
+        {
+          "title": "에이피알, 뷰티 브랜드 '닥터멜락신' 인수 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769639",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 3
       },
       "recent_date": ""
     },
     {
-      "name": "이진한",
-      "article_count": 1,
+      "name": "김지희",
+      "article_count": 2,
       "recent_articles": [
         {
-          "title": "금호석화 2분기 장사 잘했네",
-          "url": "https://n.news.naver.com/mnews/article/009/0005718151?sid=101",
-          "date": "2026.08.07. 오후 5:53"
+          "title": "\"AI 승자독식 가속화 美시총서 톱10 비중 10년새 두배로 뛰어\" - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770501",
+          "date": ""
+        },
+        {
+          "title": "[미국 주식 돋보기] AI비서 도입 확산에 … 美보안주 옥타 강세 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770503",
+          "date": ""
         }
       ],
       "top_categories": {
-        "경제": 1
+        "증권": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "문가영, 신윤재",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "'증안펀드 증액 기대감'… 하루 8% 튀어 오른 코스닥 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770109",
+          "date": ""
+        },
+        {
+          "title": "“오래 기다렸죠?” 돌아온 외국인…삼전닉스 내다팔더니 ‘이것’ 샀다 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770173",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "최용호",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "비트코인 현물 ETF, 출시 이후 최대 월간 순유출…XRP만 나 홀로 순유입 전환[엠블록레터] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770082",
+          "date": ""
+        },
+        {
+          "title": "베일 벗은 디지털자산법, 코인 투자자에게 달라지는 것[엠블록레터] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769194",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "오찬종",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "AI가 만들어 낸 ‘속도의 역전’…北핵보다 北해킹이 무서운 이유 [기자24시] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769897",
+          "date": ""
+        },
+        {
+          "title": "“구독 해지도 쉽게 해놔”…거래액 10조 넘은 앱마켓, 이용자 ‘해지 어려워’ - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769159",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "최재원",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "금리·AI 수익성 우려에 관세까지…여의도 족집게 “반등 시그널 이때 나온다” [머니닥터 시장진단] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769719",
+          "date": ""
+        },
+        {
+          "title": "“하이닉스 2028년 이익 급감”…반도체 저승사자의 섬뜩한 예측[머니닥터 시장진단] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769081",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김태성",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "\"美 3개지수 최적 조합 … ETF도 장투로\" - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769676",
+          "date": ""
+        },
+        {
+          "title": "\"주식 60%, 채권 40%로 담는 시대 끝났다\" - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768963",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김태성, 신윤재, 김송현",
+      "article_count": 2,
+      "recent_articles": [
+        {
+          "title": "[단독] \"現10조 증안펀드 100조로 키우자\" - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768992",
+          "date": ""
+        },
+        {
+          "title": "[단독] 박현주, 코스피 무너진날 “10조 증안펀드, 100조로 키우자” 제안 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769004",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 2
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "왕해나",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "삼성바이오, 유증 2.7조 조달… 펩타이드 CDMO 본격 진출 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770476",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "진영태",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "ELS, 보험갈아타기...금감원 5개 소비자위험 경고 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770437",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "곽은산",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "“서울 자가 꿈깨자”…서울 거주자의 경기 아파트 매수 4년새 최대 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770388",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김상준, 정재원",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다” - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770593",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "신유진",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "연 5100건 품질시험·가동률 100%…유유제약 제천공장, AI·로봇으로 승부수 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770385",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "이향휘",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "故명진스님 무궁화장 추서…“평등과 자비 실천” - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770394",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "문일호",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "‘트리플 할인’일 때 담아서 키워볼까…1년 만에 48% 오른 ETF [이번주 찜할 ETF] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770147",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "심상대",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "“상급지 갈아타기 직전, 주식 폭망해 포기”…내 집 마련의 꿈도 ‘흔들’ - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769822",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "정석환, 김금이, 김송현",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "\"증시 안정 위해 반드시 증액\" vs \"지수 방어 효과 제한적\" - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769689",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "추동훈",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "제일기획, 2027년 정기 임원인사 단행...권현정·홍상우 부사장 승진 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769564",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "이유섭",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "日 키옥시아, 엔비디아와 SSD 실증···韓 HBM 일부 대체 노려 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769516",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "우수민",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "‘몸값 9천억’ 범한메카텍, 코스닥 상장 본격화 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769491",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "정슬기",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "AI발 시장 혼란에 위험회피 심리 확산...中 국채 금리 사상 최저치 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769280",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "신유진, 왕해나",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "“2028년, 위고비 복제약 출시합니다”…월 1회 비만약도 개발중인 K제약 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769492",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "송민섭",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "파루 최대주주 지본, 파루 주식 5억원 추가 매수 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769328",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "이대현",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "‘전여친 스토킹 혐의’ 유력 정치인 아들 구속…“증거 인멸·도주우려” - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770596",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "추경아",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "AI 인프라 ETF '빨간불' … 레버리지보다 더 큰 손실 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768957",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김제림",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "코웨이, 글로벌 펀드매니저 유망종목으로 ‘픽’ - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769021",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김덕식",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "AI투심 하루 만에 꽁꽁  … 앤트로픽 주가, 상장 나흘만에 공모가 하회 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769003",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "이승환",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "[포토] 코스피 10개월만에 4600대 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768990",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "김슬기",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "‘젠슨 황 귀환’에도 AI 랠리에서 소외…앤트로픽은 홀로 부진한 이유[이슈 플러스] - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005769073",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "우수민, 박제완",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "구다이글로벌, 비교기업서 에이피알 제외…‘K뷰티 대장주’ 승부수 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005768798",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
+      },
+      "recent_date": ""
+    },
+    {
+      "name": "박성배",
+      "article_count": 1,
+      "recent_articles": [
+        {
+          "title": "접속과 전송 모두 5G로 LG유플 LTE꼬리표 뗀다 - 매일경제",
+          "url": "https://n.news.naver.com/mnews/article/009/0005770562",
+          "date": ""
+        }
+      ],
+      "top_categories": {
+        "증권": 1
       },
       "recent_date": ""
     }
   ],
   "articles": [
     {
-      "title": "“2030 지지율 30%대로 뚝”…부동산·증시 불만에 청년 민심 흔들",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718412?sid=101",
+      "title": "ELS, 보험갈아타기...금감원 5개 소비자위험 경고 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770437",
       "reporters": [
-        "한수진"
+        "진영태"
       ],
-      "date": "2026.08.09. 오후 1:24",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "삼전닉스 레버리지 막았더니 자금 몰려간 곳은…코스닥 레버리지 ‘날았다’",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718380?sid=101",
+      "title": "\"내년 상반기는 성장주, 3분기엔 배당주\" - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770532",
       "reporters": [
-        "한수진"
+        "김송현"
       ],
-      "date": "2026.08.09. 오전 10:02",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "“중국 때려줘서 고맙습니다 트럼프”...시퍼런 장에 주가 30% 급등한 종목 [이주의 Bull기둥]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718375?sid=101",
+      "title": "“서울 자가 꿈깨자”…서울 거주자의 경기 아파트 매수 4년새 최대 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770388",
       "reporters": [
-        "최근도"
+        "곽은산"
       ],
-      "date": "2026.08.09. 오전 9:56",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "“주가 1000원 못 넘으면 퇴출”…코스닥 상장사 ‘살얼음판’",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718370?sid=101",
+      "title": "증안펀드 확충 힘실은 李대통령…“그 정도로 효과 있을지 모르겠다” - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770593",
       "reporters": [
-        "한수진"
+        "김상준, 정재원"
       ],
-      "date": "2026.08.09. 오전 9:36",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "“반도체 몰빵 투자 이젠 안통해”…절반 덜어내고 ‘바이오’ 담으라는데 [여의도란도란]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718357?sid=101",
+      "title": "시총 미달해도 … 이익 내면 상폐 면제 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770530",
       "reporters": [
-        "홍순빈"
+        "정석환"
       ],
-      "date": "2026.08.09. 오전 6:24",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "블랙스톤·워버그핀커스 참전…달아오른 S&I 매각전 ‘1조 딜’ 될까 [M&A복덕방]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718334?sid=101",
+      "title": "[미국 주식 돋보기] AI비서 도입 확산에 … 美보안주 옥타 강세 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770503",
+      "reporters": [
+        "김지희"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "국민연금, 美캘퍼스보다 주주제안 찬성률 높았다 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770531",
+      "reporters": [
+        "정재원"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "연 5100건 품질시험·가동률 100%…유유제약 제천공장, AI·로봇으로 승부수 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770385",
+      "reporters": [
+        "신유진"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "'마스가'에 취했던 조선업…눈높이 하향 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770502",
+      "reporters": [
+        "정석환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“올해 풀리는 돈만 6조원, 내 몫도 좀 챙겨볼까”…배당·분배금 수익 ‘조준’ - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770281",
+      "reporters": [
+        "이호준"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "ETF '복붙'… 10개 중 4개 편입비중 70% 겹쳐 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770500",
+      "reporters": [
+        "이호준"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "故명진스님 무궁화장 추서…“평등과 자비 실천” - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770394",
+      "reporters": [
+        "이향휘"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "‘트리플 할인’일 때 담아서 키워볼까…1년 만에 48% 오른 ETF [이번주 찜할 ETF] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770147",
+      "reporters": [
+        "문일호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "'외국인 쇼핑' 효과 본 무신사 … 매출 34% 증가하며 실적 잔치 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770080",
+      "reporters": [
+        "이지안"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "뿔난 카카오엔터 연예인 주주들…“카카오 분할 막아달라” - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770046",
+      "reporters": [
+        "오귀환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "'증안펀드 증액 기대감'… 하루 8% 튀어 오른 코스닥 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770109",
+      "reporters": [
+        "문가영, 신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "비트코인 현물 ETF, 출시 이후 최대 월간 순유출…XRP만 나 홀로 순유입 전환[엠블록레터] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770082",
+      "reporters": [
+        "최용호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "\"노후 생활비·자녀 결혼자금 … 모든 돈에 꼬리표를 붙여라\" - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770111",
+      "reporters": [
+        "김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "美 세포배양 로봇社 셀트리오, 韓 상장 속도 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770110",
+      "reporters": [
+        "오귀환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "[속보] 국민연금 9월말 기준수익률 연초대비 13% - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770122",
+      "reporters": [
+        "정재원"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“오래 기다렸죠?” 돌아온 외국인…삼전닉스 내다팔더니 ‘이것’ 샀다 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770173",
+      "reporters": [
+        "문가영, 신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "AI가 만들어 낸 ‘속도의 역전’…北핵보다 北해킹이 무서운 이유 [기자24시] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769897",
+      "reporters": [
+        "오찬종"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "F4 “공매도 특이동향 현재로선 없어...위법 혐의 엄중 대응” - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769982",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "무신사, 3분기 누적 매출 역대 최대…영업익 67% 급증 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769843",
+      "reporters": [
+        "이지안"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "더시에나는 왜 골프존카운티를 인수하려 하나 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769888",
+      "reporters": [
+        "오귀환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“상급지 갈아타기 직전, 주식 폭망해 포기”…내 집 마련의 꿈도 ‘흔들’ - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769822",
+      "reporters": [
+        "심상대"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“거래 줄어 수익성 나빠졌는데 지분까지 매각해야 한다고?”…‘이중고’ 직면한 韓 디지털자산거래소 경쟁력 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769945",
+      "reporters": [
+        "한창호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“솔직히 당신도 공매도 하고싶잖아”…‘하락베팅’ 이달 5% 급증 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769763",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "브랜드501 인수한 에이피알…증권가 “인수가 3900억은 솔직히” [오늘 나온 보고서] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769794",
       "reporters": [
         "박제완"
       ],
-      "date": "2026.08.08. 오후 8:58",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "60% 빠졌던 효성중공업의 반전…주가 되살린 ‘12조 수주’의 힘 [이주의 Bull기둥]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718274?sid=101",
+      "title": "금리 올렸는데 은행주 왜 파래요…한발 먼저 가는 주식 ‘선반영’ 해석 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769751",
       "reporters": [
-        "문가영"
+        "김송현"
       ],
-      "date": "2026.08.08. 오후 12:57",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "거래소 “단일종목 레버리지 ETF 심사 단축은 사실무근”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718270?sid=101",
+      "title": "금리·AI 수익성 우려에 관세까지…여의도 족집게 “반등 시그널 이때 나온다” [머니닥터 시장진단] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769719",
       "reporters": [
-        "김정석"
+        "최재원"
       ],
-      "date": "2026.08.08. 오전 10:57",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "“반도체 폭락은 일단락됐다”…전문가가 꼽은 ‘8월 반등’ 시그널",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718266?sid=101",
+      "title": "IMM컨소, 12년 보유 끝 현대LNG해운 매각 마무리 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769518",
       "reporters": [
-        "털뉴스룸"
+        "박제완"
       ],
-      "date": "2026.08.08. 오전 10:23",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "“금값 떨어진 지금이 기회다”…골드바 쌓기 시작한 한·중 중앙은행 [원자재로 살아남기]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718241?sid=101",
+      "title": "금융공공기관도 코인거래소 최대주주 가능 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769740",
       "reporters": [
-        "홍순빈"
+        "한창호"
       ],
-      "date": "2026.08.08. 오전 7:35",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "美증시, 고용 악화에 금리인상 기대 후퇴…S&P500 사상최고치 마감",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718238?sid=101",
+      "title": "금감원, 공개매수신고서 심사 강화 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769677",
       "reporters": [
-        "털뉴스룸"
+        "신윤재"
       ],
-      "date": "2026.08.08. 오전 6:53",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "주주환원 외치고 7% 오른 마이크론…말 아끼고 17% 깎인 하이닉스",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718230?sid=101",
+      "title": "ETF 10년새 23배 성장…자본硏 “액티브 ETF 규제 완화해야” - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769513",
       "reporters": [
-        "김정석"
+        "김송현"
       ],
-      "date": "2026.08.08. 오전 6:07",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "‘말 많은’ 생산적 금융 ISA 전면 재검토하나…이 대통령, 개편안 질타",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718222?sid=101",
-      "reporters": [
-        "전종헌",
-        "백지연"
-      ],
-      "date": "2026.08.07. 오후 11:00",
-      "category": "경제"
-    },
-    {
-      "title": "“GPU도 전력도 아니다”…AI 기업 주가 흔든 건 결국 ‘돈’ [반도체 오디세이]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718200?sid=101",
-      "reporters": [
-        "문일호"
-      ],
-      "date": "2026.08.07. 오후 7:06",
-      "category": "경제"
-    },
-    {
-      "title": "코스피 폭락 경고 8배 급증…이번엔 샌디 공포 [플러스 관심종목]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718197?sid=101",
-      "reporters": [
-        "문일호"
-      ],
-      "date": "2026.08.07. 오후 6:46",
-      "category": "경제"
-    },
-    {
-      "title": "GS리테일 영업이익 28% '쑥'",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718178?sid=101",
-      "reporters": [
-        "서동철"
-      ],
-      "date": "2026.08.07. 오후 6:02",
-      "category": "경제"
-    },
-    {
-      "title": "투자 열풍 꺾이자 … 증권사 CP·전단채 발행 주춤",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718177?sid=101",
+      "title": "'4조대어' SK팜테코, 소수지분 매각 본격화 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769657",
       "reporters": [
         "오귀환"
       ],
-      "date": "2026.08.07. 오후 6:02",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "'메모리 3인방' 희비, 주주환원이 갈랐다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718175?sid=101",
+      "title": "삼성SDI도 1.4조원 자사주 전량 소각 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769680",
       "reporters": [
-        "김정석"
+        "정석환"
       ],
-      "date": "2026.08.07. 오후 6:02",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "금호석화 2분기 장사 잘했네",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718151?sid=101",
+      "title": "주식 거래량은 17% 뚝 … 공매도는 되레 5% 쑥 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769658",
       "reporters": [
-        "이진한"
+        "신윤재"
       ],
-      "date": "2026.08.07. 오후 5:53",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
     },
     {
-      "title": "어펄마캐피탈, 아이웨어 브랜드 블루엘리펀트에 1000억 투자",
-      "url": "https://n.news.naver.com/mnews/article/009/0005718125?sid=101",
+      "title": "민간 자본시장 개혁기구 출범…위원장에 메리츠 김용범 부회장 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769592",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "\"증시 안정 위해 반드시 증액\" vs \"지수 방어 효과 제한적\" - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769689",
+      "reporters": [
+        "정석환, 김금이, 김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "제일기획, 2027년 정기 임원인사 단행...권현정·홍상우 부사장 승진 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769564",
+      "reporters": [
+        "추동훈"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "에스텍 '헐값 공개매수' 논란 … 日 대주주에 태클 건 美 투자사 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769659",
+      "reporters": [
+        "정재원"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "\"ETF 대형주 쏠림 막으려면 액티브형 규제 완화해야\" - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769678",
+      "reporters": [
+        "김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "에이피알, 뷰티 브랜드 '닥터멜락신' 인수 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769639",
+      "reporters": [
+        "이지안"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "\"美 3개지수 최적 조합 … ETF도 장투로\" - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769676",
+      "reporters": [
+        "김태성"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "제 역할 전혀 못하는 ETF…AI·반도체만 담고 투자자는 단타 친다 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769738",
+      "reporters": [
+        "김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "비트코인 채굴 적자 수렁…채굴기업, 손절매 나서 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769679",
+      "reporters": [
+        "한창호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "日 키옥시아, 엔비디아와 SSD 실증···韓 HBM 일부 대체 노려 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769516",
+      "reporters": [
+        "이유섭"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "웨이비스, 한화시스템서 천마 핵심 모듈 후속 수주…누적 105억 원 돌파 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769342",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "대신PE, 진우엔지니어링 500억 EB 인수…국민성장펀드 첫 투자 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769216",
+      "reporters": [
+        "박제완"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "티로보틱스, CES 2027서 제조현장용 휴머노이드 ‘TR-WORKS’ 첫선 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769374",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "[단독] 금감원, 공개매수신고서 심사 강화한다…일반주주 보호 포석 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769496",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "한은 금리 인상은 선반영…금융지주 주가 일제히 하락 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769289",
+      "reporters": [
+        "김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“비트코인, 이제 채굴원가도 안 나와”…캐는 기업들도 두 손 들었다 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769304",
+      "reporters": [
+        "한창호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "M83·모터헤드, 넷플릭스 글로벌 1위 ‘꿀알바’ VFX 총괄…1700개 샷 구현 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769258",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "‘몸값 9천억’ 범한메카텍, 코스닥 상장 본격화 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769491",
+      "reporters": [
+        "우수민"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "AI발 시장 혼란에 위험회피 심리 확산...中 국채 금리 사상 최저치 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769280",
+      "reporters": [
+        "정슬기"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“2028년, 위고비 복제약 출시합니다”…월 1회 비만약도 개발중인 K제약 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769492",
+      "reporters": [
+        "신유진, 왕해나"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "파루 최대주주 지본, 파루 주식 5억원 추가 매수 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769328",
+      "reporters": [
+        "송민섭"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "홈플러스 매각에 1곳 인수의향서 제출…인수여력이 관건 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769429",
+      "reporters": [
+        "박제완"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "에브리봇, ‘머큐어 서울 마곡’에 AI 청소로봇 도입 추진…호텔 B2B 공략 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769265",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "국장 믿고 물타던 개미들, 슬슬 돈이 없다…증시 대기자금 88조 증발 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769160",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“폭락장이요? 모르겠는데요”…신고가 찍고 내년엔 더 좋다는 코스맥스 [오늘 나온 보고서] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769199",
+      "reporters": [
+        "박제완"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "주식으로 돈 벌기, 내년에도 쉽지 않다...눈높이 확 낮춰버린 월가 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769215",
+      "reporters": [
+        "정재원"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“삼전닉스보다 네가 효자다”…환율·블프·한중FTA ‘겹호재’ 에이피알 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769161",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“구독 해지도 쉽게 해놔”…거래액 10조 넘은 앱마켓, 이용자 ‘해지 어려워’ - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769159",
+      "reporters": [
+        "오찬종"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "베일 벗은 디지털자산법, 코인 투자자에게 달라지는 것[엠블록레터] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769194",
+      "reporters": [
+        "최용호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "‘전여친 스토킹 혐의’ 유력 정치인 아들 구속…“증거 인멸·도주우려” - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770596",
+      "reporters": [
+        "이대현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "\"주식 60%, 채권 40%로 담는 시대 끝났다\" - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768963",
+      "reporters": [
+        "김태성"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“하이닉스 2028년 이익 급감”…반도체 저승사자의 섬뜩한 예측[머니닥터 시장진단] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769081",
+      "reporters": [
+        "최재원"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "H&L어드밴스드, 1조원 조달 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768962",
       "reporters": [
         "오귀환"
       ],
-      "date": "2026.08.07. 오후 5:32",
-      "category": "경제"
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "[단독] \"現10조 증안펀드 100조로 키우자\" - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768992",
+      "reporters": [
+        "김태성, 신윤재, 김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "AI 인프라 ETF '빨간불' … 레버리지보다 더 큰 손실 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768957",
+      "reporters": [
+        "추경아"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "코웨이, 글로벌 펀드매니저 유망종목으로 ‘픽’ - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769021",
+      "reporters": [
+        "김제림"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "이틀에 한 번 꼴로 사이드카 울렸다…널뛰는 코스피에 개미들 ‘공황’ - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769084",
+      "reporters": [
+        "정석환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "AI투심 하루 만에 꽁꽁  … 앤트로픽 주가, 상장 나흘만에 공모가 하회 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769003",
+      "reporters": [
+        "김덕식"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "예탁자금 5개월새 88조 줄어 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768988",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "금감원, 종투사 모험자본 인정범위 확대 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768959",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "ETF도 '위험회피'… 파킹형·커버드콜 사들여 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768958",
+      "reporters": [
+        "이호준"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "[포토] 코스피 10개월만에 4600대 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768990",
+      "reporters": [
+        "이승환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“AI ETF 들어간 동료들, 말을 잃었습니다”…와중에 인기있는 상품은 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769099",
+      "reporters": [
+        "이호준"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "삼성전기, 1조7000억원 자사주 전량 소각 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769041",
+      "reporters": [
+        "한창호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "‘젠슨 황 귀환’에도 AI 랠리에서 소외…앤트로픽은 홀로 부진한 이유[이슈 플러스] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769073",
+      "reporters": [
+        "김슬기"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "[단독] 박현주, 코스피 무너진날 “10조 증안펀드, 100조로 키우자” 제안 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005769004",
+      "reporters": [
+        "김태성, 신윤재, 김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "작년 5회였는데…올해 102회, 이틀에 한번꼴 울린 사이드카 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768987",
+      "reporters": [
+        "정석환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "구다이글로벌, 비교기업서 에이피알 제외…‘K뷰티 대장주’ 승부수 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768798",
+      "reporters": [
+        "우수민, 박제완"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "에그코스메틱, 인니 BPOM 화장품 판매허가 획득…동남아·글로벌 공략 가속 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768795",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "SK, SK에코플랜트 장외매수…지분율 98.2%로 확대 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768866",
+      "reporters": [
+        "오귀환"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "한미사이언스 주주 DXVX, 대표이사·감사위원장 배임 혐의 고소 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768720",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“수익률 1.5%인데 1등입니다”…코스피 반토막 버텼다는 이 업종 [오늘 나온 보고서] - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768528",
+      "reporters": [
+        "한창호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "AI쇼크 현실로…“신입 회계사 채용 수요 매년 최대 8.5% 감소” - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768642",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "비씨월드제약, KPC ESG 진단 종합 ‘A등급’…사회 부문 노동·안전보건 ‘A+’ - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768724",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "급락장 뚫고 … 에이피알 나홀로 웃었다 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768956",
+      "reporters": [
+        "신윤재"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "삼기에너지솔루션즈, 과기부 국책과제 UGV용 배터리팩 공급…방산 진출 본격화 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768553",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "뉴온, ‘목련꽃봉오리추출물’ 담은 잇몸 건기식 ‘잇몸탄탄’ 출시 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768704",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "FTX 사태 때 악몽 떠오르네…비트코인, 끝모를 추락 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768629",
+      "reporters": [
+        "한창호"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "디에스엠, 기업 단체 수요로 ‘9.81파크 제주’ 평일 가동률 개선…인천공항으로 확장 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768506",
+      "reporters": [
+        "이상규 기자"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "증시 구원투수 ‘증안펀드’ 안통한다?…“그럼 2배로” 확대나선 대만 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768491",
+      "reporters": [
+        "김송현"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "“종목단타 위험하대서 ETF 갔는데”…17%가 상장 5년내 상폐됐다 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005768477",
+      "reporters": [
+        "이호준"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
+    },
+    {
+      "title": "접속과 전송 모두 5G로 LG유플 LTE꼬리표 뗀다 - 매일경제",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770562",
+      "reporters": [
+        "박성배"
+      ],
+      "date": "",
+      "category": "증권",
+      "source": "site"
     }
   ],
-  "last_updated": "2026-08-09 17:04:14",
-  "date": "2026-08-09"
+  "last_updated": "2026-11-29 21:12:46",
+  "date": "2026-11-29"
 }
