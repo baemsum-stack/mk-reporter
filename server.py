@@ -1,47 +1,28 @@
 """
-Render용 서버 - 캐시 파일만 읽어서 제공 (수집 안 함)
+경제지 증권부 기자 대시보드 - Render 서버
+역할: 로컬에서 collect.py로 생성된 cache/*.json 을 읽어 API 제공
+스크래핑 없음 (Naver 차단 환경)
 """
-import os, json
-from datetime import date
-from flask import Flask, jsonify, send_from_directory
+import os
+import json
+from datetime import datetime
+from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 
-DESK_INFO = {
-    "mk": [
-        {"role": "편집국장", "name": "김대영", "sub": "1995년 입사, 금융·산업·컨슈머부장 역임", "src": "2024.10 한국기자협회", "ok": True},
-        {"role": "증권부장직대", "name": "강두순", "sub": "증권부장 직무대행", "src": "2026.01.19 매일경제 인사", "ok": True},
-    ],
-    "hk": [
-        {"role": "편집국장", "name": "김용준", "sub": "2026.02 선임", "src": "2026.02 한경 공식발표", "ok": True},
-        {"role": "증권부장", "name": "김동윤", "sub": "편집국 증권부장", "src": "2026.03 한경미디어그룹 인사", "ok": True},
-    ],
-    "seoul": [
-        {"role": "편집국장", "name": "이철균", "sub": "2001년 입사, 부동산·증권·경제부 역임", "src": "2025.02.04 한국기자협회 인사", "ok": True},
-        {"role": "마켓시그널부장", "name": "황정원", "sub": "마켓시그널부장", "src": "2025.02.04 한국기자협회 인사", "ok": True},
-    ],
-    "fn": [
-        {"role": "편집국장", "name": "김홍재", "sub": "편집국장", "src": "파이낸셜뉴스 홈페이지", "ok": True},
-        {"role": "증권부장", "name": "오승범", "sub": "증권부장", "src": "2024.08 파이낸셜뉴스 인사", "ok": True},
-    ],
-    "mt": [
-        {"role": "편집국장", "name": "박재범", "sub": "2026.01 선임", "src": "2026.01 인사 종합", "ok": True},
-        {"role": "증권부장", "name": "김명룡", "sub": "증권부장", "src": "2026.01 인사 종합", "ok": True},
-    ],
-    "edaily": [
-        {"role": "편집보도국장", "name": "류성", "sub": "상무, 바이오플랫폼센터장 겸직", "src": "2025.11.28 인사 확인", "ok": True},
-        {"role": "증권시장부장", "name": "양희동", "sub": "증권시장부장", "src": "2026.07.30 뉴스와이어 인사", "ok": True},
-    ],
-    "etoday": [
-        {"role": "편집국장", "name": "이초희", "sub": "이사대우 승진", "src": "2026.01 언론인 인사 종합", "ok": True},
-        {"role": "마켓부장", "name": "구성헌", "sub": "마켓부 담당", "src": "2026.01 언론인 인사 종합", "ok": True},
-    ],
-}
+app = Flask(__name__, static_folder="static", static_url_path="")
+CORS(app)
 
-MEDIA_LIST = ["mk", "hk", "seoul", "fn", "mt", "edaily", "etoday"]
 CACHE_DIR = "cache"
 
-app = Flask(__name__, static_folder="static")
-CORS(app)
+MEDIA_NAMES = {
+    "mk":     "매일경제",
+    "hk":     "한국경제",
+    "seoul":  "서울경제",
+    "fn":     "파이낸셜뉴스",
+    "mt":     "머니투데이",
+    "edaily": "이데일리",
+    "etoday": "이투데이",
+}
 
 
 def load_cache(media_key):
@@ -55,70 +36,169 @@ def load_cache(media_key):
         return None
 
 
-@app.route("/")
-def index():
-    return send_from_directory("static", "index.html")
+def load_all_cache():
+    result = {}
+    for key in MEDIA_NAMES:
+        data = load_cache(key)
+        if data:
+            result[key] = data
+    return result
 
 
-@app.route("/api/desk")
-def get_desk():
-    return jsonify(DESK_INFO)
+# ── API ──────────────────────────────────────────────────
+
+@app.route("/api/media")
+def api_media():
+    """사용 가능한 매체 목록 + 마지막 업데이트 시간"""
+    media_info = []
+    for key, name in MEDIA_NAMES.items():
+        data = load_cache(key)
+        media_info.append({
+            "key": key,
+            "name": name,
+            "last_updated": data["last_updated"] if data else None,
+            "reporter_count": len(data["reporters"]) if data else 0,
+        })
+    return jsonify({"media": media_info})
 
 
 @app.route("/api/reporters")
-def get_reporters():
-    media_key = __import__('flask').request.args.get("media", "mk")
-    if media_key not in MEDIA_LIST:
-        return jsonify({"error": "잘못된 매체"}), 400
-    cached = load_cache(media_key)
-    if cached:
-        return jsonify({"reporters": cached.get("reporters", []), "last_updated": cached.get("last_updated")})
-    return jsonify({"reporters": [], "last_updated": None})
+def api_reporters():
+    """전체 또는 특정 매체 기자 목록
+    query params:
+      media=mk (특정 매체, 없으면 전체 합산)
+      limit=50 (기자 수 제한, 기본 50)
+    """
+    media_key = request.args.get("media", "")
+    limit = int(request.args.get("limit", 50))
 
-
-@app.route("/api/articles")
-def get_articles():
-    media_key = __import__('flask').request.args.get("media", "mk")
-    if media_key not in MEDIA_LIST:
-        return jsonify({"error": "잘못된 매체"}), 400
-    cached = load_cache(media_key)
-    if cached:
-        return jsonify({"articles": cached.get("articles", [])})
-    return jsonify({"articles": []})
-
-
-@app.route("/api/progress")
-def get_progress():
-    media_key = __import__('flask').request.args.get("media", "mk")
-    cached = load_cache(media_key)
-    if cached:
+    if media_key:
+        if media_key not in MEDIA_NAMES:
+            return jsonify({"error": "잘못된 매체 키"}), 400
+        data = load_cache(media_key)
+        if not data:
+            return jsonify({"error": "데이터 없음. 로컬에서 collect.py 실행 후 push 필요"}), 404
         return jsonify({
-            "status": "done",
-            "current": len(cached.get("articles", [])),
-            "total": len(cached.get("articles", [])),
-            "message": f"완료! {len(cached.get('reporters', []))}명 기자",
-            "last_updated": cached.get("last_updated"),
-            "has_cache": True,
-            "cache_date": cached.get("date"),
+            "media": media_key,
+            "media_name": MEDIA_NAMES[media_key],
+            "reporters": data["reporters"][:limit],
+            "total": len(data["reporters"]),
+            "last_updated": data.get("last_updated"),
         })
-    return jsonify({"status": "idle", "current": 0, "total": 0, "message": "데이터 없음. 로컬에서 수집 후 push 해주세요.", "has_cache": False})
+    else:
+        # 전체 매체 합산
+        all_data = load_all_cache()
+        combined = {}
+        last_updated = {}
+        for key, data in all_data.items():
+            last_updated[key] = data.get("last_updated")
+            for rep in data.get("reporters", []):
+                name = rep["name"]
+                if name not in combined:
+                    combined[name] = {
+                        "name": name,
+                        "media": key,
+                        "media_name": MEDIA_NAMES[key],
+                        "article_count": rep["article_count"],
+                        "recent_articles": rep.get("recent_articles", []),
+                        "top_categories": rep.get("top_categories", {}),
+                        "recent_date": rep.get("recent_date", ""),
+                    }
+                else:
+                    combined[name]["article_count"] += rep["article_count"]
+                    combined[name]["recent_articles"] += rep.get("recent_articles", [])
+
+        sorted_reporters = sorted(combined.values(), key=lambda x: -x["article_count"])[:limit]
+        return jsonify({
+            "reporters": sorted_reporters,
+            "total": len(combined),
+            "last_updated": last_updated,
+        })
 
 
-@app.route("/api/status")
-def get_status():
-    result = {}
-    for key in MEDIA_LIST:
-        cached = load_cache(key)
-        result[key] = {
-            "has_data": cached is not None,
-            "last_updated": cached.get("last_updated") if cached else None,
-            "reporter_count": len(cached.get("reporters", [])) if cached else 0,
-        }
-    return jsonify(result)
+@app.route("/api/reporters/<media_key>")
+def api_reporters_by_media(media_key):
+    """특정 매체 기자 목록"""
+    limit = int(request.args.get("limit", 50))
+    if media_key not in MEDIA_NAMES:
+        return jsonify({"error": "잘못된 매체 키"}), 400
+    data = load_cache(media_key)
+    if not data:
+        return jsonify({"error": "데이터 없음"}), 404
+    return jsonify({
+        "media": media_key,
+        "media_name": MEDIA_NAMES[media_key],
+        "reporters": data["reporters"][:limit],
+        "total": len(data["reporters"]),
+        "last_updated": data.get("last_updated"),
+        "date": data.get("date"),
+    })
+
+
+@app.route("/api/articles/<media_key>")
+def api_articles(media_key):
+    """특정 매체 최근 기사 목록"""
+    limit = int(request.args.get("limit", 100))
+    if media_key not in MEDIA_NAMES:
+        return jsonify({"error": "잘못된 매체 키"}), 400
+    data = load_cache(media_key)
+    if not data:
+        return jsonify({"error": "데이터 없음"}), 404
+    return jsonify({
+        "media": media_key,
+        "articles": data.get("articles", [])[-limit:],
+        "last_updated": data.get("last_updated"),
+    })
+
+
+@app.route("/api/summary")
+def api_summary():
+    """전체 매체 요약 (대시보드 메인용)"""
+    all_data = load_all_cache()
+    summary = []
+    for key, name in MEDIA_NAMES.items():
+        data = all_data.get(key)
+        if data:
+            top = data["reporters"][:5]
+            summary.append({
+                "key": key,
+                "name": name,
+                "reporter_count": len(data["reporters"]),
+                "top_reporters": [{"name": r["name"], "count": r["article_count"]} for r in top],
+                "last_updated": data.get("last_updated"),
+                "date": data.get("date"),
+            })
+        else:
+            summary.append({
+                "key": key,
+                "name": name,
+                "reporter_count": 0,
+                "top_reporters": [],
+                "last_updated": None,
+                "date": None,
+            })
+    return jsonify({"summary": summary, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S")})
+
+
+# ── 프론트엔드 ───────────────────────────────────────────
+
+@app.route("/")
+def index():
+    static_index = os.path.join(app.static_folder or "static", "index.html")
+    if os.path.exists(static_index):
+        return send_from_directory(app.static_folder, "index.html")
+    all_data = load_all_cache()
+    lines = ["<h2>증권부 기자 대시보드 API</h2><ul>"]
+    for key, name in MEDIA_NAMES.items():
+        data = all_data.get(key)
+        status = f"{len(data['reporters'])}명 · {data.get('last_updated','')}" if data else "데이터 없음"
+        lines.append(f"<li><b>{name}</b>: {status}</li>")
+    lines.append("</ul>")
+    lines.append("<p>엔드포인트: /api/summary · /api/reporters?media=mk · /api/reporters/hk · /api/articles/mk</p>")
+    return "\n".join(lines)
 
 
 if __name__ == "__main__":
-    os.makedirs(CACHE_DIR, exist_ok=True)
     port = int(os.environ.get("PORT", 5050))
-    print(f"서버 시작: http://0.0.0.0:{port}")
+    print(f"서버 시작: http://localhost:{port}")
     app.run(host="0.0.0.0", port=port, debug=False)
