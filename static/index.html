@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>경제지 증권부 기자·데스크 현황</title>
+<title>경제지 증권부 기자 대시보드</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <style>
 :root{--bg:#0d0f14;--bg2:#161921;--bg3:#1e2230;--border:rgba(255,255,255,0.07);--text:#e8eaf0;--text2:#8b90a0;--text3:#5a5f70;--radius:8px;--mono:'SF Mono','Fira Code',monospace;}
@@ -13,28 +13,14 @@ body{background:var(--bg);color:var(--text);font-family:-apple-system,'Noto Sans
 .tab{padding:9px 14px;font-size:12px;font-weight:500;color:var(--text3);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;user-select:none;transition:color .15s}
 .tab:hover{color:var(--text2)}
 .tab.active{color:var(--text);border-bottom-color:currentColor}
-.ldot{display:inline-block;width:6px;height:6px;border-radius:50%;animation:blink 2s infinite;margin-right:5px;vertical-align:middle}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.ldot{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:5px;vertical-align:middle}
 .slbl{font-size:11px;font-weight:500;color:var(--text2);margin-bottom:8px;display:flex;align-items:center;gap:6px}
 .slbl::after{content:'';flex:1;height:1px;background:var(--border)}
-.desk-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
-.dc{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:13px 15px;position:relative;overflow:hidden}
-.dc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ac,#fff)}
-.drole{font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px}
-.dname{font-size:15px;font-weight:500;margin-bottom:2px}
-.dsub{font-size:11px;color:var(--text2)}
-.dsrc{font-size:10px;color:var(--text3);margin-top:6px;padding-top:6px;border-top:1px solid var(--border)}
-.dbg{display:inline-flex;padding:2px 7px;border-radius:3px;font-size:10px;font-weight:500;margin-left:5px}
-.ok{background:rgba(56,201,138,.15);color:#38c98a}
-.ng{background:rgba(247,162,79,.15);color:#f7a24f}
 .status-bar{display:flex;align-items:center;gap:10px;margin-bottom:14px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:10px 14px;flex-wrap:wrap}
 .sdot{width:8px;height:8px;border-radius:50%;background:var(--text3);flex-shrink:0}
-.sdot.running{background:#4f8ef7;box-shadow:0 0 6px #4f8ef7;animation:blink .8s infinite}
-.sdot.done{background:#38c98a;box-shadow:0 0 6px #38c98a}
-.sdot.cached{background:#eda100;box-shadow:0 0 6px #eda100}
+.sdot.ok{background:#38c98a;box-shadow:0 0 6px #38c98a}
+.sdot.err{background:#e34948;box-shadow:0 0 6px #e3494855}
 .smsg{font-size:12px;color:var(--text2);flex:1}
-.pbar-bg{width:140px;height:4px;background:var(--bg3);border-radius:2px;overflow:hidden}
-.pbar-fill{height:100%;background:linear-gradient(90deg,#4f8ef7,#38c98a);border-radius:2px;transition:width .4s;width:0%}
 .refresh-btn{background:none;border:1px solid var(--border);color:var(--text3);padding:4px 10px;border-radius:5px;font-size:11px;cursor:pointer}
 .refresh-btn:hover{border-color:var(--text2);color:var(--text2)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
@@ -78,22 +64,20 @@ tr.rr:hover td{background:rgba(255,255,255,.025);cursor:pointer}
 
 <div class="tab-bar" id="TB"></div>
 
-<div class="slbl">데스크 현황 <span style="font-size:10px;font-weight:400;color:var(--text3)">최근 인사 발표 기준</span></div>
-<div class="desk-row" id="DR"></div>
+<div class="slbl">데스크 현황 <span style="font-size:10px;font-weight:400;color:var(--text3)">최근 기사 활동 기준</span></div>
 
 <div class="status-bar">
   <div class="sdot" id="SDot"></div>
   <div class="smsg" id="SMsg">로딩 중...</div>
-  <div class="pbar-bg"><div class="pbar-fill" id="PFill"></div></div>
-  <button class="refresh-btn" onclick="forceRefresh()" title="오늘 캐시 삭제 후 재수집">↺ 재수집</button>
+  <button class="refresh-btn" onclick="loadCurrent()" title="새로고침">새로고침</button>
   <span style="font-size:11px;color:var(--text3)" id="LastUp"></span>
 </div>
 
 <div class="stats">
-  <div class="stat"><div class="slb">추정 기자 수</div><div class="sv" id="SR" style="color:#4f8ef7">—</div><div class="ss">바이라인 기반</div></div>
-  <div class="stat"><div class="slb">수집 기사 수</div><div class="sv" id="SA" style="color:#38c98a">—</div><div class="ss">증권 섹션</div></div>
-  <div class="stat"><div class="slb">최다 기사 기자</div><div class="sv" id="ST" style="font-size:15px;color:#eda100">—</div><div class="ss" id="SS"></div></div>
-  <div class="stat"><div class="slb">진행률</div><div class="sv" id="SC">0%</div><div class="ss" id="SCS">대기 중</div></div>
+  <div class="stat"><div class="slb">집계 기자 수</div><div class="sv" id="SR" style="color:#4f8ef7">-</div><div class="ss">데이터 기준</div></div>
+  <div class="stat"><div class="slb">수집 기사 수</div><div class="sv" id="SA" style="color:#38c98a">-</div><div class="ss">최근 5일</div></div>
+  <div class="stat"><div class="slb">가장 많이 쓴 기자</div><div class="sv" id="ST" style="font-size:15px;color:#eda100">-</div><div class="ss" id="SS"></div></div>
+  <div class="stat"><div class="slb">업데이트</div><div class="sv" id="SC" style="font-size:13px;color:var(--text2)">-</div><div class="ss" id="SCS"></div></div>
 </div>
 
 <div class="dp" id="DP">
@@ -103,7 +87,7 @@ tr.rr:hover td{background:rgba(255,255,255,.025);cursor:pointer}
 
 <div class="grid2">
   <div class="card">
-    <div class="chd"><span class="cht">기자별 기사 수 랭킹</span><span class="chh" id="TH"></span></div>
+    <div class="chd"><span class="cht">기자별 기사 활동 현황</span><span class="chh" id="TH"></span></div>
     <input class="srch" type="text" placeholder="이름 검색..." oninput="filt(this.value)" id="Srch">
     <div style="overflow-x:auto">
       <table><thead><tr>
@@ -129,14 +113,13 @@ tr.rr:hover td{background:rgba(255,255,255,.025);cursor:pointer}
 </div>
 
 <script>
-const API = 'http://localhost:5050/api';
+const API = window.location.origin + '/api';
 const MKEYS = ['mk','hk','seoul','fn','mt','edaily','etoday'];
 const MLABEL = {mk:'매일경제',hk:'한국경제',seoul:'서울경제',fn:'파이낸셜뉴스',mt:'머니투데이',edaily:'이데일리',etoday:'이투데이'};
 const MCOLORS = {mk:'#e34948',hk:'#2a78d6',seoul:'#1baf7a',fn:'#eda100',mt:'#eb6834',edaily:'#4a3aa7',etoday:'#e87ba4'};
 const CC = ['#2a78d6','#eb6834','#1baf7a','#eda100','#e87ba4'];
 
 let cur = 'mk', reps = [], dOpen = -1, BC = null, DC = null;
-let deskData = {}, pollTimer = null;
 
 function buildTabs(){
   document.getElementById('TB').innerHTML = MKEYS.map(k=>`
@@ -149,136 +132,76 @@ async function sw(k){
   if(cur === k) return;
   cur = k;
   dOpen = -1;
-  if(pollTimer){ clearInterval(pollTimer); pollTimer = null; }
   document.getElementById('DP').classList.remove('show');
   document.getElementById('Srch').value = '';
   document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
   document.getElementById('T'+k).classList.add('active');
-  renderDesk();
   clearUI();
-  await loadMedia(k);
+  await loadCurrent();
 }
 
-async function loadMedia(k){
-  setStatus('idle', '확인 중...');
-  try {
-    // 수집 요청 (캐시 있으면 서버가 알아서 스킵)
-    const sr = await fetch(API+'/start', {
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({media: k, pages: 5})
-    });
-    const sd = await sr.json();
-
-    if(sd.cached){
-      // 오늘 캐시 있음 → 바로 데이터 로드
-      await loadData(k);
-    } else {
-      // 새로 수집 중 → 폴링 시작
-      setStatus('running', '수집 시작 중...');
-      pollTimer = setInterval(()=>poll(k), 2000);
-    }
-  } catch(e){
-    setStatus('idle', '서버 연결 실패 — python scraper.py 를 실행해주세요');
-  }
-}
-
-async function poll(k){
-  if(k !== cur){ clearInterval(pollTimer); pollTimer = null; return; }
-  try {
-    const pr = await fetch(API+'/progress?media='+k);
-    const pd = await pr.json();
-    const pct = pd.total > 0 ? Math.round(pd.current/pd.total*100) : 5;
-    setStatus('running', pd.message||'수집 중...', pct);
-    document.getElementById('SC').textContent = pct+'%';
-    document.getElementById('SCS').textContent = `${pd.current||0} / ${pd.total||0}`;
-
-    if(pd.status === 'done'){
-      clearInterval(pollTimer); pollTimer = null;
-      await loadData(k);
-    }
-  } catch(e){}
-}
-
-async function loadData(k){
+async function loadCurrent(){
+  setStatus('loading', '데이터 불러오는 중...');
   try {
     const [rr, ar] = await Promise.all([
-      fetch(API+'/reporters?media='+k),
-      fetch(API+'/articles?media='+k),
+      fetch(API+'/reporters/'+cur),
+      fetch(API+'/articles/'+cur+'?limit=30'),
     ]);
+
+    if(!rr.ok){
+      const err = await rr.json().catch(()=>({}));
+      setStatus('err', err.error || '데이터 없음 — 로컬에서 collect.py 실행 후 git push 필요');
+      return;
+    }
+
     const rd = await rr.json();
-    const ad = await ar.json();
+    const ad = ar.ok ? await ar.json() : {articles:[]};
+
     reps = rd.reporters || [];
     const arts = ad.articles || [];
 
-    document.getElementById('SR').textContent = reps.length||'—';
-    document.getElementById('SA').textContent = arts.length||'—';
+    document.getElementById('SR').textContent = reps.length || '-';
+    document.getElementById('SA').textContent = arts.length || '-';
     if(reps[0]){
       document.getElementById('ST').textContent = reps[0].name;
-      document.getElementById('SS').textContent = reps[0].article_count+'개 기사';
+      document.getElementById('SS').textContent = reps[0].article_count + '건 기사';
     }
-    document.getElementById('SC').textContent = '100%';
-    document.getElementById('SCS').textContent = rd.last_updated||'완료';
-    if(rd.last_updated) document.getElementById('LastUp').textContent = rd.last_updated+' 수집';
 
-    const today = new Date().toISOString().slice(0,10);
-    const isToday = rd.last_updated && rd.last_updated.startsWith(today);
-    setStatus(isToday ? 'cached' : 'done',
-      isToday ? `오늘 수집 완료 — ${reps.length}명 기자` : `수집 완료 — ${reps.length}명 기자`, 100);
+    const lu = rd.last_updated || rd.date || '';
+    document.getElementById('SC').textContent = lu ? lu.slice(0,10) : '-';
+    document.getElementById('SCS').textContent = lu ? lu.slice(11,16) + ' 수집' : '';
+    document.getElementById('LastUp').textContent = lu ? lu + ' 수집' : '';
+
+    setStatus('ok', `${MLABEL[cur]} 데이터 로드 완료 — ${reps.length}명 기자`);
 
     if(reps.length){ tbl(reps); charts(reps, arts); }
     if(arts.length){ feed(arts); }
-  } catch(e){}
+
+  } catch(e){
+    setStatus('err', '서버 연결 실패 — 로컬에서 collect.py 를 실행해주세요');
+  }
 }
 
-async function forceRefresh(){
-  if(!confirm(`${MLABEL[cur]} 데이터를 다시 수집할까요?\n(3~5분 소요)`)) return;
-  try {
-    await fetch(API+'/reset', {
-      method:'POST',
-      headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({media: cur})
-    });
-    clearUI();
-    await loadMedia(cur);
-  } catch(e){ alert('서버 연결 실패'); }
-}
-
-function setStatus(type, msg, pct=0){
+function setStatus(type, msg){
   const dot = document.getElementById('SDot');
-  dot.className = 'sdot' + (type==='running'?' running':type==='done'||type==='cached'?' '+(type):'');
+  dot.className = 'sdot' + (type==='ok'?' ok':type==='err'?' err':'');
   document.getElementById('SMsg').textContent = msg;
-  document.getElementById('PFill').style.width = pct+'%';
 }
 
 function clearUI(){
   reps = [];
-  ['SR','SA','ST'].forEach(id=>document.getElementById(id).textContent='—');
+  ['SR','SA','ST'].forEach(id=>document.getElementById(id).textContent='-');
   document.getElementById('SS').textContent='';
-  document.getElementById('SC').textContent='0%';
-  document.getElementById('SCS').textContent='확인 중...';
+  document.getElementById('SC').textContent='-';
+  document.getElementById('SCS').textContent='';
   document.getElementById('TH').textContent='';
   document.getElementById('AC').textContent='';
   document.getElementById('LastUp').textContent='';
   document.getElementById('TB2').innerHTML='<tr><td colspan="5"><div class="empty">데이터를 불러오는 중...</div></td></tr>';
-  document.getElementById('AF').innerHTML='<div class="empty">수집 후 표시됩니다</div>';
+  document.getElementById('AF').innerHTML='<div class="empty">로딩 중...</div>';
   document.getElementById('CL').innerHTML='';
   if(BC){BC.destroy();BC=null;}
   if(DC){DC.destroy();DC=null;}
-}
-
-function renderDesk(){
-  const color = MCOLORS[cur];
-  const desk = deskData[cur] || [];
-  document.getElementById('DR').innerHTML = desk.length
-    ? desk.map(d=>`
-      <div class="dc" style="--ac:${color}">
-        <div class="drole">${d.role}<span class="dbg ${d.ok?'ok':'ng'}">${d.ok?'확인':'미확인'}</span></div>
-        <div class="dname">${d.name}</div>
-        <div class="dsub">${d.sub}</div>
-        <div class="dsrc">${d.src}</div>
-      </div>`).join('')
-    : '<div style="color:var(--text3);font-size:12px;padding:10px">데스크 정보 없음</div>';
 }
 
 function tbl(list){
@@ -296,7 +219,7 @@ function tbl(list){
       <td style="color:#e8eaf0">${r.name}</td>
       <td><div class="bw"><div class="b" style="width:${w}px;background:${color}"></div><span class="bn">${r.article_count}</span></div></td>
       <td><span class="cb" style="background:${color}28;color:${color}">${cat}</span></td>
-      <td style="color:#5a5f70;font-size:11px">${recent.slice(0,22)||'—'}</td>
+      <td style="color:#5a5f70;font-size:11px">${recent.slice(0,22)||'-'}</td>
     </tr>`;
   }).join('');
 }
@@ -310,41 +233,52 @@ function charts(reporters, articles){
   BC = new Chart(document.getElementById('BC'),{
     type:'bar',
     data:{labels:top8.map(r=>r.name),datasets:[{data:top8.map(r=>r.article_count),backgroundColor:color+'bb',borderRadius:3,borderSkipped:false}]},
-    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.parsed.y}개`}}},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.parsed.y}건`}}},
       scales:{x:{grid:{color:'rgba(255,255,255,0.06)'},ticks:{color:'#898781',font:{size:10}},border:{display:false}},
-              y:{grid:{color:'rgba(255,255,255,0.06)'},ticks:{color:'#898781',font:{size:10},stepSize:5},border:{display:false}}}}
+              y:{grid:{color:'rgba(255,255,255,0.06)'},ticks:{color:'#898781',font:{size:10},stepSize:1},border:{display:false}}}}
   });
+
+  // 카테고리 집계: recent_articles의 date/title 기반 OR top_categories 사용
   const catMap = {};
+  reporters.forEach(r=>{
+    Object.entries(r.top_categories||{}).forEach(([cat,cnt])=>{
+      catMap[cat] = (catMap[cat]||0) + cnt;
+    });
+  });
+  // articles가 있으면 articles.category 도 반영
   articles.forEach(a=>{ if(a.category) catMap[a.category]=(catMap[a.category]||0)+1; });
+
   const cats = Object.entries(catMap).sort((a,b)=>b[1]-a[1]).slice(0,5);
   const total = cats.reduce((s,c)=>s+c[1],0)||1;
   if(DC) DC.destroy();
-  DC = new Chart(document.getElementById('DC'),{
-    type:'doughnut',
-    data:{labels:cats.map(c=>c[0]),datasets:[{data:cats.map(c=>c[1]),backgroundColor:CC,borderWidth:2,borderColor:'#161921'}]},
-    options:{responsive:true,maintainAspectRatio:false,cutout:'65%',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.parsed}건`}}}}
-  });
-  document.getElementById('CL').innerHTML = cats.map((c,i)=>
-    `<span style="font-size:10px;color:var(--text3);display:flex;align-items:center;gap:3px">
-      <span style="width:7px;height:7px;border-radius:2px;background:${CC[i]}"></span>${c[0]} ${Math.round(c[1]/total*100)}%
-    </span>`).join('');
+  if(cats.length){
+    DC = new Chart(document.getElementById('DC'),{
+      type:'doughnut',
+      data:{labels:cats.map(c=>c[0]),datasets:[{data:cats.map(c=>c[1]),backgroundColor:CC,borderWidth:2,borderColor:'#161921'}]},
+      options:{responsive:true,maintainAspectRatio:false,cutout:'65%',plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.parsed}건`}}}}
+    });
+    document.getElementById('CL').innerHTML = cats.map((c,i)=>
+      `<span style="font-size:10px;color:var(--text3);display:flex;align-items:center;gap:3px">
+        <span style="width:7px;height:7px;border-radius:2px;background:${CC[i]}"></span>${c[0]} ${Math.round(c[1]/total*100)}%
+      </span>`).join('');
+  }
 }
 
 function feed(arts){
-  document.getElementById('AC').textContent = arts.length+'개';
+  document.getElementById('AC').textContent = arts.length+'건';
   document.getElementById('AF').innerHTML = [...arts].reverse().slice(0,10).map(a=>`
     <div class="ai"><div class="ad"></div>
-    <div><div class="at">${a.title}</div>
-    <div class="am">✍ ${(a.reporters||[]).join(', ')||'미확인'} · ${a.date?.slice(0,10)||''}</div></div></div>`).join('');
+    <div><a class="at" href="${a.url||'#'}" target="_blank" style="color:inherit;text-decoration:none">${a.title}</a>
+    <div class="am">${a.reporter||''} · ${a.date?.slice(0,10)||''}</div></div></div>`).join('');
 }
 
 function showD(i){
   if(dOpen===i){closeD();return;} dOpen=i;
   const r=reps[i];
-  document.getElementById('DN').textContent = r.name+' 기자 — '+MLABEL[cur];
-  document.getElementById('DM').textContent = `총 ${r.article_count}개 기사`;
+  document.getElementById('DN').textContent = r.name+' 기자 @ '+MLABEL[cur];
+  document.getElementById('DM').textContent = `총 ${r.article_count}건 기사`;
   document.getElementById('DA').innerHTML = (r.recent_articles||[]).length
-    ? r.recent_articles.map(a=>`<div class="da"><div style="color:#e8eaf0">${a.title}</div><div style="font-size:10px;color:#5a5f70;margin-top:2px">${a.date?.slice(0,10)||''}</div></div>`).join('')
+    ? r.recent_articles.slice().reverse().map(a=>`<div class="da"><a href="${a.url||'#'}" target="_blank" style="color:#e8eaf0;text-decoration:none">${a.title}</a><div style="font-size:10px;color:#5a5f70;margin-top:2px">${a.date?.slice(0,10)||''}</div></div>`).join('')
     : '<div style="font-size:12px;color:#5a5f70">기사 정보 없음</div>';
   document.getElementById('DP').classList.add('show');
 }
@@ -352,13 +286,8 @@ function closeD(){ dOpen=-1; document.getElementById('DP').classList.remove('sho
 
 async function init(){
   buildTabs();
-  try {
-    const dr = await fetch(API+'/desk');
-    if(dr.ok) deskData = await dr.json();
-  } catch(e){}
-  renderDesk();
   clearUI();
-  await loadMedia('mk');
+  await loadCurrent();
 }
 
 init();
